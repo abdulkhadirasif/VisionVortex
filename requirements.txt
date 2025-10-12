@@ -2,18 +2,6 @@ openai
 
 python-dotenv
 
-langchain-openai
-
-langchain_google_genai
-
-langchain-anthropic
-
-langchain-ollama
-
-langchain_core
-
-streamlit
-
 gradio
 
 huggingface_hub
@@ -22,20 +10,4 @@ langchain_huggingface
 
 transformers
 
-torch
-
-langchain
-
-langchain-aws
-
-groq
-
-langchain-groq
-
-langchain-community
-
-pypdf
-
-bs4
-
-langchain-chroma
+flask
