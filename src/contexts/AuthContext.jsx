@@ -22,13 +22,13 @@ export const AuthProvider = ({ children }) => {
     setLoading(false);
   }, []);
 
-  const login = (email, role) => {
+  const login = (employeeNumber, role) => {
     const userData = {
       id: crypto.randomUUID(),
-      email,
+      employeeNumber,
       role,
-      fullName: email.split('@')[0],
-      department: role === 'Manager' ? 'Management' : 'Operations'
+      fullName: `Employee-${employeeNumber}`,
+      department: role === 'Manager' ? 'Management' : 'Operations',
     };
     localStorage.setItem('performanceUser', JSON.stringify(userData));
     setUser(userData);
@@ -45,7 +45,7 @@ export const AuthProvider = ({ children }) => {
     login,
     logout,
     loading,
-    isAuthenticated: !!user
+    isAuthenticated: !!user,
   };
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

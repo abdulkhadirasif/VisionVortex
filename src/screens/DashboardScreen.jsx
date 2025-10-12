@@ -1,6 +1,8 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
+import axios from 'axios';
+import { useEffect } from 'react';
 
 const features = [
   {
@@ -49,6 +51,15 @@ const features = [
 
 const DashboardScreen = () => {
   const { user } = useAuth();
+
+  useEffect(() => {
+    testFunction();
+  });
+
+  const testFunction = async () => {
+    const response = await axios.get("http://192.168.29.20:8001");
+    console.log(response.data.message);
+  }
 
   const gradientColors = {
     blue: 'linear-gradient(to right, #3b82f6, #2563eb)',

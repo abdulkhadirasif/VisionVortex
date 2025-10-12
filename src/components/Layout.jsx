@@ -10,6 +10,7 @@ const navItems = [
   { path: '/plans', label: 'Dev Plans', icon: '📋' },
   { path: '/mentorship', label: 'Mentorship', icon: '🤝' },
   { path: '/progress', label: 'Progress', icon: '🎯' },
+  { path: '/profile', label: 'Profile', icon: '👤' },
 ];
 
 const Layout = ({ children }) => {

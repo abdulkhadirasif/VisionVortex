@@ -1,15 +1,16 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { AuthProvider } from './contexts/AuthContext';
-import ProtectedRoute from './components/ProtectedRoute';
-import Layout from './components/Layout';
-import LoginScreen from './screens/LoginScreen';
-import DashboardScreen from './screens/DashboardScreen';
-import PerformanceDataScreen from './screens/PerformanceDataScreen';
-import AIAnalysisScreen from './screens/AIAnalysisScreen';
-import FeedbackSentimentScreen from './screens/FeedbackSentimentScreen';
-import PlanGeneratorScreen from './screens/PlanGeneratorScreen';
-import MentorshipScreen from './screens/MentorshipScreen';
-import ProgressDashboardScreen from './screens/ProgressDashboardScreen';
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { AuthProvider } from "./contexts/AuthContext";
+import ProtectedRoute from "./components/ProtectedRoute";
+import Layout from "./components/Layout";
+import LoginScreen from "./screens/LoginScreen";
+import DashboardScreen from "./screens/DashboardScreen";
+import PerformanceDataScreen from "./screens/PerformanceDataScreen";
+import AIAnalysisScreen from "./screens/AIAnalysisScreen";
+import FeedbackSentimentScreen from "./screens/FeedbackSentimentScreen";
+import PlanGeneratorScreen from "./screens/PlanGeneratorScreen";
+import MentorshipScreen from "./screens/MentorshipScreen";
+import ProgressDashboardScreen from "./screens/ProgressDashboardScreen";
+import ProfileScreen from "./screens/ProfileScreen"
 
 function App() {
   return (
@@ -33,6 +34,16 @@ function App() {
               <ProtectedRoute>
                 <Layout>
                   <PerformanceDataScreen />
+                </Layout>
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/profile"
+            element={
+              <ProtectedRoute>
+                <Layout>
+                  <ProfileScreen />
                 </Layout>
               </ProtectedRoute>
             }

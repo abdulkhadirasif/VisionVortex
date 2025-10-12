@@ -2,18 +2,64 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useAuth } from '../contexts/AuthContext';
 import { useNavigate } from 'react-router-dom';
+import { useGlobal } from "../contexts/GlobalContext.jsx";
+import axios from 'axios';
 
 const LoginScreen = () => {
-  const [email, setEmail] = useState('');
+  const [employeeNumber, setEmployeeNumber] = useState('');
   const [selectedRole, setSelectedRole] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
   const { login } = useAuth();
   const navigate = useNavigate();
 
-  const handleSubmit = (e) => {
+  const { backendUrl, updateRole } = useGlobal();
+
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    if (email && selectedRole) {
-      login(email, selectedRole);
-      navigate('/dashboard');
+    setError('');
+    // if (!employeeNumber || !selectedRole) {
+    //   setError('Please enter your employee number and select a role.');
+    //   return;
+    // }
+
+    // try {
+    //   setLoading(true);
+    //   const response = await axios.post(`${backendUrl}`, {
+    //     employee_id: employeeNumber,
+    //   });
+
+    //   const role = response.data.role;
+    //   if (response.status === 200 && selectedRole === role) {
+    //     // Perform frontend login
+    //     login(employeeNumber, selectedRole);
+    //     updateRole(role);
+    //     navigate('/dashboard');
+    //   }
+
+    //    else if (response.status === 200 && selectedRole != role) {
+    //     setError("Role mismatch");
+    //    }
+      
+    //   else {
+    //     setError('Invalid response from server.');
+    //   }
+    // } catch (err) {
+    //   console.error(err);
+    //   setError('Unable to connect to server. Please try again later.');
+    // } finally {
+    //   setLoading(false);
+    // }
+         updateRole("MAnager");
+        navigate('/dashboard');
+  };
+
+  const handleInputChange = (e) => {
+    const value = e.target.value;
+    // Only allow numbers
+    if (/^\d*$/.test(value)) {
+      setEmployeeNumber(value);
     }
   };
 
@@ -40,14 +86,16 @@ const LoginScreen = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.3, duration: 0.5 }}
           >
-            <label className="form-label">Email Address</label>
+            <label className="form-label">Employee Number</label>
             <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
+              type="text"
+              value={employeeNumber}
+              onChange={handleInputChange}
               className="form-input"
-              placeholder="your.email@company.com"
+              placeholder="Enter your employee number"
               required
+              inputMode="numeric"
+              pattern="\d*"
             />
           </motion.div>
 
@@ -78,6 +126,8 @@ const LoginScreen = () => {
             </div>
           </motion.div>
 
+          {error && <p className="error-text">{error}</p>}
+
           <motion.button
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -85,15 +135,14 @@ const LoginScreen = () => {
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             type="submit"
-            disabled={!email || !selectedRole}
+            disabled={!employeeNumber || !selectedRole || loading}
             className="submit-button"
           >
-            Continue
+            {loading ? 'Signing In...' : 'Continue'}
           </motion.button>
         </form>
       </motion.div>
 
-      {/* CSS in the same file */}
       <style>{`
         .login-container {
           min-height: 100vh;
@@ -132,7 +181,6 @@ const LoginScreen = () => {
         }
 
         .form-label {
-          display: block;
           font-size: 0.875rem;
           font-weight: 500;
           color: #334155;
@@ -144,8 +192,8 @@ const LoginScreen = () => {
           padding: 12px 16px;
           border: 1px solid #cbd5e1;
           border-radius: 12px;
-          transition: all 0.2s;
           font-size: 1rem;
+          transition: all 0.2s;
         }
 
         .form-input:focus {
@@ -201,7 +249,6 @@ const LoginScreen = () => {
           color: white;
           border: none;
           cursor: pointer;
-          transition: background 0.2s, transform 0.1s;
         }
 
         .submit-button:hover {
@@ -211,6 +258,12 @@ const LoginScreen = () => {
         .submit-button:disabled {
           background: #cbd5e1;
           cursor: not-allowed;
+        }
+
+        .error-text {
+          color: #dc2626;
+          font-size: 0.875rem;
+          text-align: center;
         }
       `}</style>
     </div>
