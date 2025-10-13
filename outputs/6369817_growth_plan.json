@@ -1,0 +1,113 @@
+{
+  "EmployeeNumber": "6369817",
+  "EmployeeName": "Jessica Gordon",
+  "Role": "Manager",
+  "Technical": {
+    "goal": "Complete one domain certification in CIO or BA within 6 months.",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "3",
+        "focus_area": "Project Management",
+        "topics": [
+          "Agile Methodologies",
+          "Scrum Best Practices"
+        ],
+        "resources": [
+          {
+            "title": "60 Days of Scrum",
+            "creator": "Eric Matthes"
+          },
+          {
+            "title": "Agile Development Methodologies",
+            "creator": "YouTube channel"
+          }
+        ]
+      },
+      {
+        "month": "5",
+        "focus_area": "Risk Management",
+        "topics": [
+          "Identify Project Risks",
+          "Mitigate Risks"
+        ],
+        "resources": [
+          {
+            "title": "7 Steps to Maximize Productivity",
+            "creator": "YouTube channel"
+          },
+          {
+            "title": "Project Risk Management Strategies",
+            "creator": "YouTube channel"
+          }
+        ]
+      }
+    ]
+  },
+  "Behavioral": {
+    "goal": "Improve in Time Management, Problem Solving, Teamwork, Leadership, Communication by 20-30%",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "4",
+        "focus_area": "Time Management",
+        "topics": [
+          "Optimize Meeting Time Allocation",
+          "Effective Task Prioritization"
+        ],
+        "resources": [
+          {
+            "title": "7 Steps to Maximize Productivity",
+            "creator": "YouTube channel"
+          },
+          {
+            "title": "Mastering Time Management Techniques",
+            "creator": "YouTube channel"
+          }
+        ]
+      },
+      {
+        "month": "6",
+        "focus_area": "Leadership",
+        "topics": [
+          "Develop Leadership Skills",
+          "Build Team Culture"
+        ],
+        "resources": [
+          {
+            "title": "Leadership Development Series",
+            "creator": "YouTube channel"
+          },
+          {
+            "title": "Building Strong Team Dynamics",
+            "creator": "YouTube channel"
+          }
+        ]
+      }
+    ]
+  },
+  "Domain": {
+    "goal": "Complete one domain certification in Business within 6 months.",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "6",
+        "focus_area": "Business Certifications",
+        "topics": [
+          "Financial Analysis",
+          "Market Strategy"
+        ],
+        "resources": [
+          {
+            "title": "Financial Analysis Basics",
+            "creator": "YouTube channel"
+          },
+          {
+            "title": "Market Strategy for Businesses",
+            "creator": "YouTube channel"
+          }
+        ]
+      }
+    ]
+  }
+}

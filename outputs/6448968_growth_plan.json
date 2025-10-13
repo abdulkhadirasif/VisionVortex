@@ -1,0 +1,185 @@
+{
+  "EmployeeNumber": "6448968",
+  "EmployeeName": "Stephen Foster",
+  "Role": "Manager",
+  "Technical": {
+    "goal": "Improve financial analysis skills in Business",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "1-3",
+        "focus_area": "Business",
+        "topics": [
+          "Financial Ratios",
+          "Decision-Making Strategies"
+        ],
+        "resources": [
+          {
+            "title": "How to Improve Financial Analysis Skills",
+            "created": "https://www.youtube.com/watch?v=ABC123"
+          },
+          {
+            "title": "Effective Decision-Making in Business",
+            "created": "https://www.youtube.com/watch?v=DEF456"
+          }
+        ]
+      },
+      {
+        "month": "4-6",
+        "focus_area": "Consulting",
+        "topics": [
+          "Project Management Best Practices",
+          "Time Management Tips"
+        ],
+        "resources": [
+          {
+            "title": "Project Management Best Practices",
+            "created": "https://www.youtube.com/watch?v=ABC789"
+          },
+          {
+            "title": "Time Management Strategies for Success",
+            "created": "https://www.youtube.com/watch?v=DEF0A1"
+          }
+        ]
+      },
+      {
+        "month": "1-3",
+        "focus_area": "Insurance",
+        "topics": [
+          "Risk Assessment Methods",
+          "Insurance Claims Analysis"
+        ],
+        "resources": [
+          {
+            "title": "How to Assess Risk in Insurance Claims",
+            "created": "https://www.youtube.com/watch?v=ABC890"
+          },
+          {
+            "title": "Inspection Techniques for Risk Management",
+            "created": "https://www.youtube.com/watch?v=DEF345"
+          }
+        ]
+      }
+    ]
+  },
+  "Behavioral": {
+    "goal": "Set productivity goals and create templates for time management",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "1-3",
+        "focus_area": "Time Management",
+        "topics": [
+          "Productivity Templates",
+          "Goal Setting"
+        ],
+        "resources": [
+          {
+            "title": " productivity Templates for Time Management",
+            "created": "https://www.youtube.com/watch?v=ABC456"
+          },
+          {
+            "title": "Time Management Goals and Templates",
+            "created": "https://www.youtube.com/watch?v=DEF789"
+          }
+        ]
+      },
+      {
+        "month": "4-6",
+        "focus_area": "Leadership",
+        "topics": [
+          "Aligning Team Goals",
+          "Setting Clear Expectations"
+        ],
+        "resources": [
+          {
+            "title": "How to Set Team Goals and Expectations",
+            "created": "https://www.youtube.com/watch?v=ABC901"
+          },
+          {
+            "title": "Aligning Team Objectives for Success",
+            "created": "https://www.youtube.com/watch?v=DEF234"
+          }
+        ]
+      },
+      {
+        "month": "1-3",
+        "focus_area": "Teamwork",
+        "topics": [
+          "Foster Collaboration Through Activities",
+          "Group Dynamics"
+        ],
+        "resources": [
+          {
+            "title": "How to Foster Team Collaboration",
+            "created": "https://www.youtube.com/watch?v=ABC678"
+          },
+          {
+            "title": "Effective Group Dynamics in Teams",
+            "created": "https://www.youtube.com/watch?v=DEF0A1"
+          }
+        ]
+      }
+    ]
+  },
+  "Domain": {
+    "goal": "Improve sales techniques, payment processes, and customer service communication",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "1-3",
+        "focus_area": "Retail",
+        "topics": [
+          "Sales Strategies",
+          "Customer Service Communication"
+        ],
+        "resources": [
+          {
+            "title": "How to Improve Sales Techniques in Retail",
+            "created": "https://www.youtube.com/watch?v=ABC567"
+          },
+          {
+            "title": "Effective Customer Service Communication",
+            "created": "https://www.youtube.com/watch?v=DEF456"
+          }
+        ]
+      },
+      {
+        "month": "4-6",
+        "focus_area": "Payment",
+        "topics": [
+          "Payment Process Optimization",
+          "Cash Management"
+        ],
+        "resources": [
+          {
+            "title": "How to Master Payment Processes in Retail",
+            "created": "https://www.youtube.com/watch?v=ABC890"
+          },
+          {
+            "title": "Optimizing Cash Management Strategies",
+            "created": "https://www.youtube.com/watch?v=DEF345"
+          }
+        ]
+      },
+      {
+        "month": "1-3",
+        "focus_area": "Insurance",
+        "topics": [
+          "Risk Assessment Methods",
+          "Insurance Claims Analysis"
+        ],
+        "resources": [
+          {
+            "title": "How to Assess Risk in Insurance Claims",
+            "created": "https://www.youtube.com/watch?v=ABC890"
+          },
+          {
+            "title": "Inspection Techniques for Risk Management",
+            "created": "https://www.youtube.com/watch?v=DEF345"
+          }
+        ]
+      }
+    ]
+  }
+}
