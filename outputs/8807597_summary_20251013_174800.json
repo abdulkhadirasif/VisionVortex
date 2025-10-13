@@ -1,0 +1,17 @@
+{
+  "EmployeeNumber": "8807597",
+  "EmployeeName": "Benjamin Luna",
+  "Role": "Scrum Master",
+  "Technical": {
+    "metrics_raw": "Agile: 54%; Master: 47%; Certified: 39%; AS: 49%",
+    "Summary": "Benjamin Luna consistently meets expectations and delivers high-quality work across various technical domains. His skills in Agile methodologies, Master project requirements, Advanced Requirements (AS), and certifications are strong, but there is room for improvement in these areas."
+  },
+  "Behavioral": {
+    "metrics_raw": "{'Time Management': '89%', 'Leadership': '80%', 'Teamwork': '78%', 'Problem Solving': '30%'}",
+    "Summary": "Benjamin demonstrates excellent communication, leadership, and teamwork. He leads effectively, collaborates well with team members, and works efficiently. While he excels in these areas, there is potential for enhanced collaboration and clearer verbal communication in future projects."
+  },
+  "Domain": {
+    "metrics_raw": "{'Payment': '35%', 'Banking': '81%', 'Application-specific business knowledge': '44%', 'Retail': '37%'}",
+    "Summary": "Benjamin has strong technical knowledge across payment systems, banking, application-specific business knowledge, and retail. His certifications and advanced BA training reflect his proficiency in these domains, with scores above average."
+  }
+}

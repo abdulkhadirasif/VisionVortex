@@ -4,7 +4,7 @@ SkillSphere REST API — Flask version
 """
 
 from flask import Flask, request, jsonify
-from app.extract import extract_strengths_gaps
+from app.extract import build_detailed_response
 
 app = Flask(__name__)
 
@@ -19,15 +19,31 @@ def analyze():
     try:
         data = request.get_json(force=True)
         emp_id = str(data.get("employee_id", "")).strip()
+        role = str(data.get("role", "")).strip().lower()  # must be explicitly provided
 
+        # Validate required parameters
         if not emp_id:
-            return jsonify({"error": "Missing employee_id"}), 400
+            return jsonify({"error": "Missing 'employee_id'"}), 400
+        if not role:
+            return jsonify({"error": "Missing 'role'. Must be 'employee' or 'manager'."}), 400
+        if role not in ("employee", "manager"):
+            return jsonify({"error": f"Invalid role '{role}'. Must be 'employee' or 'manager'."}), 400
 
-        result = extract_strengths_gaps(emp_id)
+        # Route logic based on role
+        if role == "employee":
+            result = build_detailed_response(emp_id)
+        else:
+            result = {
+                "message": "Manager analysis feature coming soon.",
+                "employee_id": emp_id,
+                "role": role,
+            }
+
         return jsonify(result), 200
 
     except Exception as e:
         return jsonify({"error": str(e)}), 500
+
 
 
 if __name__ == "__main__":

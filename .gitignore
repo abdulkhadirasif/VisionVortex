@@ -13,9 +13,9 @@ venv/
 # Secrets and environment
 .env
 
-# Data files
-*.xlsx
-*.csv
+# # Data files
+# *.xlsx
+# *.csv
 
 # System
 .DS_Store

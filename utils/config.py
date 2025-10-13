@@ -1,15 +1,16 @@
-# utils/config.py
-from dotenv import load_dotenv
 import os
-from pathlib import Path
+from dotenv import load_dotenv
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+# Load .env file
+load_dotenv()
 
-# Load .env file from project root
-load_dotenv(dotenv_path=BASE_DIR / ".env")
+# Read environment variables
+MODEL_SOURCE = os.getenv("MODEL_SOURCE", "ollama").lower()
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "deepseek-r1:1.5b")
+HF_MODEL = os.getenv("HF_MODEL", "")
+HF_TOKEN = os.getenv("HF_TOKEN", "")
 
-HF_TOKEN = (os.getenv("HF_TOKEN") or "").strip()
-HF_MODEL = (os.getenv("HF_MODEL") or "").strip()
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_PATH = os.path.join(BASE_DIR, "data", "zenSkillSphere_Sample_Data.xlsx")
 
-# directory for Chroma (not used now, but kept for future)
-CHROMA_DIR = str(BASE_DIR / "db" / "chroma")
+SAVE_TO_FILE = True

@@ -1,0 +1,17 @@
+{
+  "EmployeeNumber": "3772310",
+  "EmployeeName": "Peggy Diaz",
+  "Role": "Dev",
+  "Technical": {
+    "metrics_raw": "CX: 34%; IS: 38%; Default: 65%; CX: 83%",
+    "Summary": "Peggy Diaz excels in technical aspects with strong leadership and problem-solving skills. She demonstrates 'Strong' in CX, 'Developing' in IS, and 'Needs Focus' in Default based on her Performance Areas."
+  },
+  "Behavioral": {
+    "metrics_raw": "{'Leadership': '86%', 'Problem Solving': '70%', 'Teamwork': '77%', 'Communication': '86%', 'Time Management': '32%'}",
+    "Summary": "She shows 'Developing' in Leadership, 'Strong' in Problem Solving, 'Good' in Teamwork, 'Strong' in Communication, and 'Needs Focus' in Time Management. Her Feedback highlights strengths in removing impediments, enhancing collaboration, improving sprint velocity, and continuous improvement."
+  },
+  "Domain": {
+    "metrics_raw": "{'Application-specific business knowledge': '45%', 'Payment': '55%', 'Retail': '34%', 'Banking': '37%', 'Insurance': '64%'}",
+    "Summary": "Peggy's domain knowledge is 'Needs Focus' in Application-specific business knowledge and Banking due to low scores compared to 70%."
+  }
+}

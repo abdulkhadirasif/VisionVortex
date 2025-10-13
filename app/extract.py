@@ -1,251 +1,247 @@
 """
-SkillSphere - Employee Feedback Analyzer
-----------------------------------------
-This script:
-- Reads employee feedback and performance data from `zenSkillSphere_Sample_Data.xlsx`
-- Combines multiple feedback sources (Manager, Self, Peers, Goals, KRAs)
-- Calls a Hugging Face inference model to extract:
-  - Technical / Behavioral / Domain strengths
-  - Technical / Behavioral / Domain gaps
-  - Summary and next steps
+SkillSphere - Employee AI Summary (Technical / Behavioral / Domain)
+Uses local Ollama model (e.g., deepseek-r1:1.5b) for personalized insight generation.
 """
 
-import json
-from pathlib import Path
-from typing import Any, Dict
-import pandas as pd
-from huggingface_hub import InferenceClient
-from utils.config import HF_TOKEN, HF_MODEL
-import json
+import os
 import re
-from typing import Any, Dict
+import json
+import pandas as pd
+import requests
+from pathlib import Path
+from typing import Dict
+from utils.config import SAVE_TO_FILE
 
 
-# ==========================================
-# PATHS
-# ==========================================
+# ===============================
+# CONFIGURATION
+# ===============================
 BASE = Path(__file__).resolve().parent.parent
-DATA_XLSX = BASE / "data" / "zenSkillSphere_Sample_Data.xlsx"
+DATA_PATH = BASE / "data" / "zenSkillSphere_Sample_Data.xlsx"
+OLLAMA_URL = "http://localhost:11434/api/generate"
+OLLAMA_MODEL = "deepseek-r1:1.5b"
+
+# Cache DataFrame in memory
+_df_cache = None
 
 
-# ==========================================
-# DATA LOADING
-# ==========================================
+# ===============================
+# LOAD EMPLOYEE DATA
+# ===============================
 def load_data() -> pd.DataFrame:
-    """Load the Excel file """
-    if not DATA_XLSX.exists():
-        raise FileNotFoundError(f"Excel file not found: {DATA_XLSX}")
+    global _df_cache
+    if _df_cache is not None:
+        return _df_cache
 
-    df = pd.read_excel(DATA_XLSX, sheet_name="Sheet1")
+    if not os.path.exists(DATA_PATH):
+        raise FileNotFoundError(f"Excel file not found: {DATA_PATH}")
 
-    required_cols = [
-        "Emp Number",
-        "Emp Name",
-        "Band",
-        "Performance Review Text (Manager)",
-        "Performance Review Text (Self)",
-        "Achieved Goals",
-        "KRAs",
-    ]
-    for col in required_cols:
-        if col not in df.columns:
-            raise ValueError(f"Missing required column in Excel: '{col}'")
+    df = pd.read_excel(DATA_PATH)
+    df.columns = df.columns.str.strip()
+    df["Emp Number"] = (
+        df["Emp Number"]
+        .astype(str)
+        .str.replace(r"\.0$", "", regex=True)
+        .str.strip()
+        .str.replace(r"[^0-9]", "", regex=True)
+    )
 
+    _df_cache = df
     return df
 
 
-# ==========================================
-# PROMPT GENERATION
-# ==========================================
-PROMPT_TEMPLATE = """
-You are an AI performance coach. Based on the employee feedback below,
-analyze and return the results as **valid JSON only**, with this exact structure:
+# ===============================
+# PROMPT CREATION
+# ===============================
+def build_prompt(emp: dict) -> str:
+    return f"""
+You are an AI performance coach.
 
-{{
-  "strengths": {{
-    "technical": ["..."],
-    "behavioral": ["..."],
-    "domain": ["..."]
-  }},
-  "gaps": {{
-    "technical": ["..."],
-    "behavioral": ["..."],
-    "domain": ["..."]
-  }},
-  "summary": "Concise performance summary in 3-4 lines.",
-  "next_steps": ["Practical, short-term development actions for growth"]
-}}
+Your task is to analyze the employee’s feedback and performance data to create three distinct summaries:
+1. **Technical Summary** – Focus on technical strengths and improvement areas and Do NOT include any numbers, percentages, or scores.
+2. **Behavioral Summary** – Focus on communication, leadership, and teamwork aspects and Do NOT include any numbers, percentages, or scores.
+3. **Domain Summary** – Focus on the employee’s understanding of business or product domains and Do NOT include any numbers, percentages, or scores.
 
-Context:
-Employee: {name}
-Role/Band: {role}
+STRICT RULES:
+- Do NOT include any numbers, percentages, or scores.
+- Interpret all numeric data (like 86%, 32%, CX: 83%) qualitatively, e.g., "strong", "developing", "needs focus", etc.
+- Use a friendly, conversational tone — write as if you are directly advising the employee.
+- Highlight both strengths and development areas in each summary.
+- Keep each summary concise (3–4 sentences).
+- Never include “data”, “metrics”, or “percentages” in your wording.
 
-Feedback (Manager, Self, Peer, Goals, KRAs):
-{feedback}
+### EMPLOYEE PROFILE
+Name: {emp.get('Emp Name', '')}
+Role/Band: {emp.get('Band', '')}
+Project: {emp.get('Project Name', '')}
+
+### FEEDBACK
+Manager Feedback: {emp.get('Performance Review Text (Manager)', '')}
+
+### CONTEXT
+Achieved Goals: {emp.get('Achieved Goals', '')}
+KRAs: {emp.get('KRAs', '')}
+
+### PERFORMANCE AREAS
+Technical: {emp.get('Technical', '')}
+Behavioral: {emp.get('Behavioral', '')}
+Domain: {emp.get('Domain', '')}
+
+Now return the response clearly separated into:
+**Technical Summary:** ...
+**Behavioral Summary:** ...
+**Domain Summary:** ...
 """
 
 
 
-def build_prompt(emp_row: pd.Series) -> str:
-    """Combine multiple feedback sources into one coherent text block."""
-    feedback_parts = [
-        emp_row.get("Performance Review Text (Manager)", ""),
-        emp_row.get("Performance Review Text (Self)", ""),
-        emp_row.get("Achieved Goals", ""),
-        emp_row.get("KRAs", ""),
-    ]
-    feedback_combined = "\n".join([str(f).strip() for f in feedback_parts if pd.notna(f) and str(f).strip()])
-
-    return PROMPT_TEMPLATE.format(
-        name=emp_row.get("Emp Name", "Unknown"),
-        role=emp_row.get("Band", "Unknown"),
-        feedback=feedback_combined or "No feedback provided."
-    )
-
-
-# ==========================================
-# HUGGING FACE INFERENCE
-# ==========================================
-def call_hf_inference(prompt: str) -> str:
-    """Call the Hugging Face Zephyr model using conversational API."""
-    if not HF_MODEL:
-        raise RuntimeError("HF_MODEL not set in .env file.")
-    if not HF_TOKEN:
-        raise RuntimeError("HF_TOKEN not set in .env file.")
-
-    from huggingface_hub import InferenceClient
-    client = InferenceClient(model=HF_MODEL, token=HF_TOKEN)
-
-    # Define messages for conversational model
-    messages = [
-        {
-            "role": "system",
-            "content": (
-                "You are an expert AI performance coach. "
-                "Your task is to analyze employee feedback and respond ONLY in valid JSON. "
-                "The JSON must contain these exact keys: strengths, gaps, summary, next_steps. "
-                "Each category should be broken into technical, behavioral, and domain aspects."
-            ),
-        },
-        {"role": "user", "content": prompt},
-    ]
-
-    response = client.chat_completion(
-        messages=messages,
-        max_tokens=600,
-        temperature=0.4,
-        top_p=0.9    
-    )
-
-    # print("\n\n==== RAW MODEL OUTPUT ====\n")
-    # print(response)
-    # print("\n===========================\n")    
-
-    # Extract generated content
-    try:
-        if hasattr(response, "choices") and response.choices:
-            return response.choices[0].message["content"]
-        elif isinstance(response, dict) and "choices" in response:
-            return response["choices"][0]["message"]["content"]
-        else:
-            return str(response)
-    except Exception:
-        return str(response)
-
-
-# ==========================================
-# JSON PARSING
-# ==========================================
-def extract_json_from_text(text: str) -> Dict[str, Any]:
-    """Extract the JSON portion safely from chat model output (handles [ASS], markdown, etc.)."""
-    text = (text or "").strip()
-
-    # 1️⃣ Remove junk tags often returned by chat models
-    text = re.sub(r"^\[ASS\]|\[SYS\]|\[USER\]", "", text, flags=re.IGNORECASE).strip()
-    text = text.replace("```json", "").replace("```", "").strip()
-
-    # 2️⃣ Direct JSON attempt
-    try:
-        parsed = json.loads(text)
-        if isinstance(parsed, dict):
-            return parsed
-    except Exception:
-        pass
-
-    # 3️⃣ Find JSON block inside text
-    match = re.search(r"\{(?:[^{}]|(?R))*\}", text, flags=re.DOTALL)
-    if match:
-        candidate = match.group(0)
-        try:
-            parsed = json.loads(candidate)
-            if isinstance(parsed, dict):
-                return parsed
-        except Exception:
-            pass
-
-    # 4️⃣ Fallback (summary only)
-    return {
-        "strengths": {"technical": [], "behavioral": [], "domain": []},
-        "gaps": {"technical": [], "behavioral": [], "domain": []},
-        "summary": text[:600] + "..." if len(text) > 600 else text,
-        "next_steps": [],
+# ===============================
+# OLLAMA INFERENCE
+# ===============================
+def call_ollama_inference(prompt: str) -> str:
+    payload = {
+        "model": OLLAMA_MODEL,
+        "prompt": prompt,
+        "options": {"temperature": 0.5, "num_predict": 700},
     }
 
-# ==========================================
-# STRUCTURE VALIDATION
-# ==========================================
-def ensure_structure(parsed: Dict[str, Any]) -> Dict[str, Any]:
-    """Ensure output JSON always has the expected structure."""
-    def normalize_section(section):
-        if isinstance(section, list):
-            return {"technical": section, "behavioral": [], "domain": []}
-        if isinstance(section, dict):
-            for key in ["technical", "behavioral", "domain"]:
-                section.setdefault(key, [])
-            return section
-        return {"technical": [], "behavioral": [], "domain": []}
+    try:
+        response = requests.post(OLLAMA_URL, json=payload, stream=True, timeout=180)
+        response.raise_for_status()
+    except Exception as e:
+        raise RuntimeError(f"Failed to connect to Ollama: {e}")
 
-    parsed["strengths"] = normalize_section(parsed.get("strengths", {}))
-    parsed["gaps"] = normalize_section(parsed.get("gaps", {}))
-    parsed.setdefault("summary", "")
-    parsed.setdefault("next_steps", [])
-    return parsed
+    full_output = ""
+    print("==== RAW OLLAMA RESPONSE ====")
+    for line in response.iter_lines():
+        if line:
+            try:
+                chunk = json.loads(line)
+                if "response" in chunk:
+                    print(chunk["response"], end="", flush=True)
+                    full_output += chunk["response"]
+            except json.JSONDecodeError:
+                continue
+    print("\n==== END RAW OLLAMA RESPONSE ====\n")
+    return full_output.strip()
 
 
-# ==========================================
-# MAIN EXTRACTION LOGIC
-# ==========================================
-def extract_strengths_gaps(employee_id: str) -> Dict[str, Any]:
-    """Fetch a specific employee’s data, send to model, and format structured output."""
+# ===============================
+# PARSE OUTPUT (SMART)
+# ===============================
+def parse_three_sections(text: str) -> Dict[str, str]:
+    """
+    Extract the three required sections even if it's plain text/markdown.
+    Looks for "Technical Summary:", "Behavioral Summary:", "Domain Summary:".
+    """
+    # Normalize headers (strip bold/markdown)
+    cleaned = text.replace("**", "")
+    # Greedy but safe splits
+    tech = ""
+    beh = ""
+    dom = ""
+
+    # Try regex blocks
+    tech_match = re.search(r"Technical Summary:\s*(.*?)(?:Behavioral Summary:|Domain Summary:|$)", cleaned, re.I | re.S)
+    beh_match = re.search(r"Behavioral Summary:\s*(.*?)(?:Domain Summary:|$)", cleaned, re.I | re.S)
+    dom_match = re.search(r"Domain Summary:\s*(.*)$", cleaned, re.I | re.S)
+
+    if tech_match:
+        tech = tech_match.group(1).strip().strip("-").strip()
+    if beh_match:
+        beh = beh_match.group(1).strip().strip("-").strip()
+    if dom_match:
+        dom = dom_match.group(1).strip().strip("-").strip()
+
+    # Final polish: collapse excessive whitespace / separators
+    def _tidy(s: str) -> str:
+        s = re.sub(r"\s+\n", " ", s)
+        s = re.sub(r"\n+", " ", s)
+        s = re.sub(r"\s{2,}", " ", s)
+        return s.strip()
+
+    return {
+        "technical": _tidy(tech),
+        "behavioral": _tidy(beh),
+        "domain": _tidy(dom),
+    }
+
+    
+
+# ===============================
+# SAVE RESPONSE TO FILE
+# ===============================
+def save_response_to_file(employee_id: str, response: Dict):
+    """Save AI output JSON to a file under /outputs folder (named by Employee ID)."""
+    from datetime import datetime
+    output_dir = BASE / "outputs"
+    output_dir.mkdir(exist_ok=True)
+
+    file_path = output_dir / f"{employee_id}_summary_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
+    with open(file_path, "w", encoding="utf-8") as f:
+        json.dump(response, f, indent=2, ensure_ascii=False)
+
+    print(f"✅ Saved response to: {file_path}")
+
+
+# ===============================
+# MAIN BUILDER
+# ===============================
+def build_detailed_response(employee_id: str) -> Dict:
     df = load_data()
 
-    # Match the "Emp Number" column (numeric)
-    emp_row = df[df["Emp Number"] == int(employee_id)] if employee_id.isdigit() else pd.DataFrame()
-    if emp_row.empty:
+    # normalize the incoming id
+    emp_id_clean = re.sub(r"[^0-9]", "", str(employee_id)).strip()
+    row = df[df["Emp Number"] == emp_id_clean]
+
+    if row.empty:
         raise ValueError(f"No employee found with ID {employee_id}")
 
-    emp = emp_row.iloc[0]
+    emp = row.iloc[0].to_dict()
+
+    # call model
     prompt = build_prompt(emp)
-    raw_output = call_hf_inference(prompt)
-    parsed = extract_json_from_text(raw_output)
-    structured = ensure_structure(parsed)
+    raw = call_ollama_inference(prompt)
+    sections = parse_three_sections(raw)
 
-    return {
-        "employee_id": str(emp.get("Emp Number")),
-        "name": emp.get("Emp Name"),
-        "role": emp.get("Band"),
-        **structured,
+    # role: prefer "Role" if present, fallback to "Band"
+    role_val = emp.get("Role") if "Role" in emp and not pd.isna(emp.get("Role")) else emp.get("Band", "")
+
+    # Build final JSON in your requested shape
+    result = {
+        "EmployeeNumber": emp_id_clean,
+        "EmployeeName": emp.get("Emp Name", ""),
+        "Role": role_val if role_val is not None else "",
+        "Technical": {
+            "metrics_raw": str(emp.get("Technical", "")).strip(),
+            "Summary": sections.get("technical", ""),
+        },
+        "Behavioral": {
+            "metrics_raw": str(emp.get("Behavioral", "")).strip(),
+            "Summary": sections.get("behavioral", ""),
+        },
+        "Domain": {
+            "metrics_raw": str(emp.get("Domain", "")).strip(),
+            "Summary": sections.get("domain", ""),
+        },
+        
     }
+    if SAVE_TO_FILE:
+        save_response_to_file(emp_id_clean, result)
+
+    return result
 
 
-# ==========================================
-# CLI TEST MODE
-# ==========================================
+# ===============================
+# CLI
+# ===============================
 if __name__ == "__main__":
     import argparse
-    parser = argparse.ArgumentParser(description="SkillSphere JSON extractor")
-    parser.add_argument("--id", "-i", required=True, help="Employee ID (e.g., 3772310)")
+    parser = argparse.ArgumentParser(description="Build detailed JSON (metrics + summaries) for an employee.")
+    parser.add_argument("--id", "-i", required=True, help="Employee ID to analyze")
     args = parser.parse_args()
 
-    result = extract_strengths_gaps(args.id)
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    out = build_detailed_response(args.id)
+    print(json.dumps(out, indent=2, ensure_ascii=False))
+
+
