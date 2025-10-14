@@ -135,6 +135,35 @@ const MentorshipScreen = () => {
       <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} className="mentorship-header">
         <h1 className="mentorship-title">Mentorship & Career Paths</h1>
         <p className="mentorship-subtitle">Connect with mentors and visualize your career progression</p>
+        <br />
+                <br />
+
+         <div
+    style={{
+      display: 'inline-block',
+      backgroundColor: '#1e293b',
+      color: '#f8fafc',
+      fontSize: '1rem',
+      fontWeight: '200',
+      padding: '0.5rem 0.5rem',
+      borderRadius: '9999px',
+      boxShadow: '0 2px 6px rgba(30, 41, 59, 0.3)',
+      letterSpacing: '0.5px',
+      animation: 'pulse 2s infinite',
+    }}
+  >
+    🚧 This feature is under development — Coming Soon!
+  </div>
+
+  <style>
+    {`
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.05); opacity: 0.8; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+    `}
+  </style>
       </motion.div>
 
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="mentorship-button-wrapper">

@@ -59,12 +59,68 @@ const FeedbackSentimentScreen = () => {
 
   return (
     <div style={{ padding: '2rem', maxWidth: '1280px', margin: '0 auto' }}>
-      <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} style={{ marginBottom: '2rem' }}>
-        <h1 style={{ fontSize: '1.875rem', fontWeight: '700', color: '#1e293b', marginBottom: '0.5rem' }}>
-          Feedback Quality & Sentiment
-        </h1>
-        <p style={{ color: '#475569' }}>Analyze sentiment and normalize feedback across the organization</p>
-      </motion.div>
+     <motion.div
+  initial={{ opacity: 0, y: -20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.6 }}
+  style={{
+    marginBottom: '2rem',
+    backgroundColor: '#f8fafc',
+    padding: '1.5rem',
+    borderRadius: '1rem',
+    boxShadow: '0 4px 12px rgba(0, 0, 0, 0.05)',
+    textAlign: 'center',
+  }}
+>
+  <h1
+    style={{
+      fontSize: '1.875rem',
+      fontWeight: '700',
+      color: '#0f172a',
+      marginBottom: '0.75rem',
+    }}
+  >
+    Feedback Quality & Sentiment
+  </h1>
+
+  <p
+    style={{
+      color: '#475569',
+      fontSize: '1.1rem',
+      marginBottom: '1.5rem',
+    }}
+  >
+    Analyze sentiment and normalize feedback across the organization.
+  </p>
+
+  <div
+    style={{
+      display: 'inline-block',
+      backgroundColor: '#1e293b',
+      color: '#f8fafc',
+      fontSize: '1rem',
+      fontWeight: '600',
+      padding: '0.75rem 1.25rem',
+      borderRadius: '9999px',
+      boxShadow: '0 2px 6px rgba(30, 41, 59, 0.3)',
+      letterSpacing: '0.5px',
+      animation: 'pulse 2s infinite',
+    }}
+  >
+    🚧 This feature is under development — Coming Soon!
+  </div>
+
+  <style>
+    {`
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.05); opacity: 0.8; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+    `}
+  </style>
+</motion.div>
+
 
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} style={{ marginBottom: '2rem' }}>
         <button

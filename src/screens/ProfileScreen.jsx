@@ -1,13 +1,18 @@
 import { motion } from "framer-motion";
+import { useGlobal } from "../contexts/GlobalContext.jsx";
 
 const ProfileScreen = () => {
-  // Static dummy data
+
+    const { selectedRole, employeeNumber, backendUrl } = useGlobal();
+
+
   const profile = {
-    name: "Himanshu Golani",
-    employeeNumber: "12345",
+    name: "Asish",
+    employeeNumber: employeeNumber,
     manager_name: "Priya Sharma",
     tech_stack: "Java, Spring Boot, React, AWS",
     business_domain: "FinTech and Compliance",
+    role: selectedRole
   };
 
   const fadeInUp = {
@@ -25,6 +30,36 @@ const ProfileScreen = () => {
       >
         <h1 className="profile-title">Employee Profile</h1>
         <p className="profile-subtitle">View your personal and professional details</p>
+
+        <br />
+        <br />
+
+         <div
+    style={{
+      display: 'inline-block',
+      backgroundColor: '#1e293b',
+      color: '#f8fafc',
+      fontSize: '1rem',
+      fontWeight: '600',
+      padding: '0.75rem 1.25rem',
+      borderRadius: '9999px',
+      boxShadow: '0 2px 6px rgba(30, 41, 59, 0.3)',
+      letterSpacing: '0.5px',
+      animation: 'pulse 2s infinite',
+    }}
+  >
+    🚧 This feature is under development — Coming Soon!
+  </div>
+
+  <style>
+    {`
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.05); opacity: 0.8; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+    `}
+  </style>
       </motion.div>
 
       {/* Profile Card */}

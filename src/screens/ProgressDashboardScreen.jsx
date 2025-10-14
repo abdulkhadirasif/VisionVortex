@@ -76,6 +76,37 @@ const ProgressDashboardScreen = () => {
           Progress Dashboard
         </h1>
         <p style={{ color: '#475569' }}>Track continuous improvement and engagement metrics</p>
+
+        <br />
+        <br />
+        
+
+         <div
+    style={{
+      display: 'inline-block',
+      backgroundColor: '#1e293b',
+      color: '#f8fafc',
+      fontSize: '1rem',
+      fontWeight: '600',
+      padding: '0.75rem 1.25rem',
+      borderRadius: '9999px',
+      boxShadow: '0 2px 6px rgba(30, 41, 59, 0.3)',
+      letterSpacing: '0.5px',
+      animation: 'pulse 2s infinite',
+    }}
+  >
+    🚧 This feature is under development — Coming Soon!
+  </div>
+
+  <style>
+    {`
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.05); opacity: 0.8; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+    `}
+  </style>
       </motion.div>
 
       <motion.div
