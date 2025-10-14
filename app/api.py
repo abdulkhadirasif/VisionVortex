@@ -6,6 +6,7 @@ SkillSphere REST API — Flask version
 from flask import Flask, request, jsonify
 from app.extract import build_detailed_response
 from app.plans import build_dev_plan 
+from app.manager_analysis import build_manager_summary
 
 app = Flask(__name__)
 
@@ -33,12 +34,8 @@ def analyze():
         # Route logic based on role
         if role == "employee":
             result = build_detailed_response(emp_id)
-        else:
-            result = {
-                "message": "Manager analysis feature coming soon.",
-                "employee_id": emp_id,
-                "role": role,
-            }
+        elif role == "manager":
+            result = build_manager_summary(emp_id)
 
         return jsonify(result), 200
 

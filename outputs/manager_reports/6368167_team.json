@@ -1,0 +1,3806 @@
+{
+  "ManagerID": "6368167",
+  "TotalEmployees": 475,
+  "Team": [
+    {
+      "Emp Number": "3772310",
+      "Emp Name": "Peggy Diaz",
+      "Performance Score": 90,
+      "CSAT Score": 4.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5146466",
+      "Emp Name": "Katherine Short",
+      "Performance Score": 99,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "8807597",
+      "Emp Name": "Benjamin Luna",
+      "Performance Score": 93,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8558521",
+      "Emp Name": "Michelle Garrett",
+      "Performance Score": 70,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2430306",
+      "Emp Name": "Nathan Williams",
+      "Performance Score": 87,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5036607",
+      "Emp Name": "Jonathan Walker",
+      "Performance Score": 96,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "8581930",
+      "Emp Name": "Julian Moss",
+      "Performance Score": 81,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5667783",
+      "Emp Name": "Shawn Cardenas",
+      "Performance Score": 77,
+      "CSAT Score": 4.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6349476",
+      "Emp Name": "Ruth Lewis",
+      "Performance Score": 100,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3234383",
+      "Emp Name": "Miguel Thomas",
+      "Performance Score": 94,
+      "CSAT Score": 3.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7176424",
+      "Emp Name": "Elizabeth Nolan",
+      "Performance Score": 85,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6116398",
+      "Emp Name": "Rhonda Smith",
+      "Performance Score": 94,
+      "CSAT Score": 3.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5585052",
+      "Emp Name": "Shelly Duncan",
+      "Performance Score": 94,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6867594",
+      "Emp Name": "Alexis Gutierrez",
+      "Performance Score": 99,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6521168",
+      "Emp Name": "Zoe Weaver",
+      "Performance Score": 73,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2664475",
+      "Emp Name": "Mark Bush",
+      "Performance Score": 72,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6350294",
+      "Emp Name": "Robert Ryan",
+      "Performance Score": 93,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "8191151",
+      "Emp Name": "Mark Briggs",
+      "Performance Score": 80,
+      "CSAT Score": 4.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9884075",
+      "Emp Name": "Craig Graham",
+      "Performance Score": 93,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5933593",
+      "Emp Name": "Mary Smith",
+      "Performance Score": 81,
+      "CSAT Score": 4.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5024140",
+      "Emp Name": "Jasmine Bennett",
+      "Performance Score": 76,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7232737",
+      "Emp Name": "Steve Mack",
+      "Performance Score": 95,
+      "CSAT Score": 3.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6600460",
+      "Emp Name": "Christina Esparza",
+      "Performance Score": 84,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6368167",
+      "Emp Name": "Michelle Saunders",
+      "Performance Score": 75,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1908064",
+      "Emp Name": "Kayla Phillips",
+      "Performance Score": 87,
+      "CSAT Score": 3.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "6432992",
+      "Emp Name": "Brittany Johnson",
+      "Performance Score": 91,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5077360",
+      "Emp Name": "Mark Ramos",
+      "Performance Score": 96,
+      "CSAT Score": 4.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3185904",
+      "Emp Name": "Allison Collins",
+      "Performance Score": 95,
+      "CSAT Score": 4.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1736979",
+      "Emp Name": "Mark Benjamin",
+      "Performance Score": 84,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3926083",
+      "Emp Name": "Alex Thompson",
+      "Performance Score": 99,
+      "CSAT Score": 4.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9298135",
+      "Emp Name": "Darius Walters",
+      "Performance Score": 90,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5675297",
+      "Emp Name": "Timothy Sanders",
+      "Performance Score": 93,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5143867",
+      "Emp Name": "Jacqueline Santana",
+      "Performance Score": 88,
+      "CSAT Score": 3.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2864322",
+      "Emp Name": "Wanda Harris",
+      "Performance Score": 87,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3879812",
+      "Emp Name": "Christine Richardson",
+      "Performance Score": 74,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9255570",
+      "Emp Name": "Kelly Lewis",
+      "Performance Score": 86,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4072977",
+      "Emp Name": "Laura Daniels",
+      "Performance Score": 94,
+      "CSAT Score": 3.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9343909",
+      "Emp Name": "Clayton Kennedy",
+      "Performance Score": 86,
+      "CSAT Score": 4.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7354406",
+      "Emp Name": "William Thomas",
+      "Performance Score": 78,
+      "CSAT Score": 4.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9405123",
+      "Emp Name": "Jason Wright",
+      "Performance Score": 80,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "3318033",
+      "Emp Name": "Richard Hamilton",
+      "Performance Score": 89,
+      "CSAT Score": 3.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3875849",
+      "Emp Name": "Elizabeth Schneider",
+      "Performance Score": 98,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "1151939",
+      "Emp Name": "Rebekah Hansen",
+      "Performance Score": 96,
+      "CSAT Score": 3.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7816335",
+      "Emp Name": "William Taylor",
+      "Performance Score": 100,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "7574540",
+      "Emp Name": "Johnathan Baker",
+      "Performance Score": 75,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7719794",
+      "Emp Name": "Jennifer Ramirez",
+      "Performance Score": 100,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2946731",
+      "Emp Name": "Mr. Calvin Tucker",
+      "Performance Score": 98,
+      "CSAT Score": 4.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "9119782",
+      "Emp Name": "Jamie Kennedy",
+      "Performance Score": 72,
+      "CSAT Score": 3.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7973483",
+      "Emp Name": "Eddie Krueger",
+      "Performance Score": 74,
+      "CSAT Score": 3.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8797644",
+      "Emp Name": "Anthony Roberts",
+      "Performance Score": 97,
+      "CSAT Score": 4.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2212828",
+      "Emp Name": "Martha Hernandez",
+      "Performance Score": 80,
+      "CSAT Score": 3.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "3974769",
+      "Emp Name": "Desiree Bowen",
+      "Performance Score": 90,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5701080",
+      "Emp Name": "Christine Ray",
+      "Performance Score": 73,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3233579",
+      "Emp Name": "Tiffany Aguilar",
+      "Performance Score": 87,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4862557",
+      "Emp Name": "Nicole Parks",
+      "Performance Score": 97,
+      "CSAT Score": 3.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3923254",
+      "Emp Name": "Alexis Mills",
+      "Performance Score": 88,
+      "CSAT Score": 4.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2735055",
+      "Emp Name": "James Cabrera",
+      "Performance Score": 79,
+      "CSAT Score": 3.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2590073",
+      "Emp Name": "Michelle Andrews",
+      "Performance Score": 86,
+      "CSAT Score": 3.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4541627",
+      "Emp Name": "Heidi Perez",
+      "Performance Score": 85,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2317009",
+      "Emp Name": "Micheal Evans",
+      "Performance Score": 91,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7217646",
+      "Emp Name": "Sharon Stephens",
+      "Performance Score": 96,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "4853623",
+      "Emp Name": "Terry Mccullough",
+      "Performance Score": 94,
+      "CSAT Score": 3.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1713164",
+      "Emp Name": "Lisa Davis",
+      "Performance Score": 75,
+      "CSAT Score": 4.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5365236",
+      "Emp Name": "Joseph Weaver",
+      "Performance Score": 87,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1920874",
+      "Emp Name": "Virginia Brown DVM",
+      "Performance Score": 96,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5241705",
+      "Emp Name": "Jillian Escobar",
+      "Performance Score": 92,
+      "CSAT Score": 4.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5221648",
+      "Emp Name": "Jennifer Alexander",
+      "Performance Score": 92,
+      "CSAT Score": 4.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9441997",
+      "Emp Name": "Donald Williams",
+      "Performance Score": 78,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "3323302",
+      "Emp Name": "Charles Williams",
+      "Performance Score": 91,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1457523",
+      "Emp Name": "Christopher Martinez",
+      "Performance Score": 95,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5156513",
+      "Emp Name": "Robert Vance",
+      "Performance Score": 85,
+      "CSAT Score": 3.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7720949",
+      "Emp Name": "Benjamin Krueger",
+      "Performance Score": 70,
+      "CSAT Score": 4.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4636108",
+      "Emp Name": "Tiffany Douglas",
+      "Performance Score": 70,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "9760356",
+      "Emp Name": "Ellen Evans",
+      "Performance Score": 74,
+      "CSAT Score": 3.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8430904",
+      "Emp Name": "Elizabeth Hamilton",
+      "Performance Score": 71,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6188398",
+      "Emp Name": "Regina Graves",
+      "Performance Score": 86,
+      "CSAT Score": 5.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "7981889",
+      "Emp Name": "Kevin Kelley",
+      "Performance Score": 71,
+      "CSAT Score": 5.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7695138",
+      "Emp Name": "Briana Carpenter",
+      "Performance Score": 86,
+      "CSAT Score": 3.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "9477246",
+      "Emp Name": "Jeffrey Hernandez",
+      "Performance Score": 90,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4094705",
+      "Emp Name": "Carl Skinner",
+      "Performance Score": 94,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "6711736",
+      "Emp Name": "Michelle Thomas",
+      "Performance Score": 75,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "2768500",
+      "Emp Name": "Crystal Chase",
+      "Performance Score": 77,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8321130",
+      "Emp Name": "Natasha Vasquez",
+      "Performance Score": 75,
+      "CSAT Score": 4.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "8885710",
+      "Emp Name": "Craig Harris",
+      "Performance Score": 94,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1130673",
+      "Emp Name": "Theresa Gregory",
+      "Performance Score": 88,
+      "CSAT Score": 3.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "9932636",
+      "Emp Name": "Miss Shelly Williams",
+      "Performance Score": 77,
+      "CSAT Score": 5.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "3563392",
+      "Emp Name": "Brandon Smith",
+      "Performance Score": 84,
+      "CSAT Score": 4.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3540018",
+      "Emp Name": "Sarah Dixon",
+      "Performance Score": 79,
+      "CSAT Score": 4.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7994636",
+      "Emp Name": "Donald Johnson",
+      "Performance Score": 78,
+      "CSAT Score": 4.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8935369",
+      "Emp Name": "Richard Dawson",
+      "Performance Score": 83,
+      "CSAT Score": 3.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7982815",
+      "Emp Name": "Tanya Sherman",
+      "Performance Score": 93,
+      "CSAT Score": 3.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "4790136",
+      "Emp Name": "Zachary Morris",
+      "Performance Score": 80,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2865617",
+      "Emp Name": "Carolyn Stanton",
+      "Performance Score": 98,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4084886",
+      "Emp Name": "James Hicks",
+      "Performance Score": 82,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9446203",
+      "Emp Name": "Michelle Cruz",
+      "Performance Score": 77,
+      "CSAT Score": 3.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "9352770",
+      "Emp Name": "Terry Hill",
+      "Performance Score": 86,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4167075",
+      "Emp Name": "Manuel Bennett",
+      "Performance Score": 79,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "1603612",
+      "Emp Name": "Kim Molina",
+      "Performance Score": 74,
+      "CSAT Score": 3.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1959090",
+      "Emp Name": "Michael Escobar",
+      "Performance Score": 94,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3713640",
+      "Emp Name": "Anthony Long",
+      "Performance Score": 100,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5405077",
+      "Emp Name": "Cody Smith",
+      "Performance Score": 100,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5130242",
+      "Emp Name": "Ralph Burke",
+      "Performance Score": 98,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "6571095",
+      "Emp Name": "Joseph Haas",
+      "Performance Score": 97,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "9642137",
+      "Emp Name": "Tracey Perez",
+      "Performance Score": 93,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1012803",
+      "Emp Name": "Paul Lee",
+      "Performance Score": 88,
+      "CSAT Score": 4.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6481493",
+      "Emp Name": "Christopher Johnson",
+      "Performance Score": 73,
+      "CSAT Score": 3.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2497732",
+      "Emp Name": "Nicole Murphy",
+      "Performance Score": 72,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "1429803",
+      "Emp Name": "Arthur Flores",
+      "Performance Score": 86,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8535177",
+      "Emp Name": "Mr. Joe Baker",
+      "Performance Score": 83,
+      "CSAT Score": 3.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5500170",
+      "Emp Name": "Lisa Richardson",
+      "Performance Score": 97,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "8009093",
+      "Emp Name": "James Mack",
+      "Performance Score": 94,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5871062",
+      "Emp Name": "Jacob Haas",
+      "Performance Score": 72,
+      "CSAT Score": 3.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "3205161",
+      "Emp Name": "Mrs. Kelsey Reyes",
+      "Performance Score": 97,
+      "CSAT Score": 4.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2466016",
+      "Emp Name": "Gabriel King",
+      "Performance Score": 82,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "2615361",
+      "Emp Name": "Brenda Jones",
+      "Performance Score": 82,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2534487",
+      "Emp Name": "Eric Berry",
+      "Performance Score": 80,
+      "CSAT Score": 4.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9450939",
+      "Emp Name": "Patricia Johnson",
+      "Performance Score": 82,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3913226",
+      "Emp Name": "Michael Miller",
+      "Performance Score": 70,
+      "CSAT Score": 3.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5799187",
+      "Emp Name": "Joseph Swanson",
+      "Performance Score": 97,
+      "CSAT Score": 3.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1796012",
+      "Emp Name": "James Miller DVM",
+      "Performance Score": 76,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9852986",
+      "Emp Name": "Samantha Holt",
+      "Performance Score": 71,
+      "CSAT Score": 4.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3797808",
+      "Emp Name": "Laurie Liu",
+      "Performance Score": 73,
+      "CSAT Score": 4.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4815382",
+      "Emp Name": "Erin Johnson",
+      "Performance Score": 73,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1240495",
+      "Emp Name": "Tammy Lucas",
+      "Performance Score": 77,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "1534068",
+      "Emp Name": "Vincent Jackson",
+      "Performance Score": 77,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5298973",
+      "Emp Name": "Sarah Benson",
+      "Performance Score": 81,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5027700",
+      "Emp Name": "Janice Sanchez",
+      "Performance Score": 72,
+      "CSAT Score": 3.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7792241",
+      "Emp Name": "Stephen Rowland",
+      "Performance Score": 91,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6488424",
+      "Emp Name": "Juan Gregory",
+      "Performance Score": 90,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8205645",
+      "Emp Name": "Paul Johnson",
+      "Performance Score": 77,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3084235",
+      "Emp Name": "John Gonzalez",
+      "Performance Score": 89,
+      "CSAT Score": 4.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7404373",
+      "Emp Name": "Sonia Watson",
+      "Performance Score": 86,
+      "CSAT Score": 3.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "4765676",
+      "Emp Name": "Julie Clark",
+      "Performance Score": 97,
+      "CSAT Score": 5.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4105642",
+      "Emp Name": "Adam Barrera",
+      "Performance Score": 71,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "9798972",
+      "Emp Name": "Bruce Raymond",
+      "Performance Score": 74,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "6508856",
+      "Emp Name": "Heidi Howe PhD",
+      "Performance Score": 76,
+      "CSAT Score": 3.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5673376",
+      "Emp Name": "Matthew Dennis",
+      "Performance Score": 90,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3655107",
+      "Emp Name": "Carlos Fernandez",
+      "Performance Score": 76,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "8701358",
+      "Emp Name": "Duane Thompson",
+      "Performance Score": 99,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4949186",
+      "Emp Name": "Kenneth Roberts",
+      "Performance Score": 77,
+      "CSAT Score": 4.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2669648",
+      "Emp Name": "Pamela Glover",
+      "Performance Score": 100,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7414628",
+      "Emp Name": "Michelle Becker",
+      "Performance Score": 82,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5614003",
+      "Emp Name": "Gary Clarke",
+      "Performance Score": 71,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "1106411",
+      "Emp Name": "Erica Curtis",
+      "Performance Score": 74,
+      "CSAT Score": 3.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7365969",
+      "Emp Name": "Amy Munoz",
+      "Performance Score": 81,
+      "CSAT Score": 4.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7003880",
+      "Emp Name": "Matthew Cole Jr.",
+      "Performance Score": 94,
+      "CSAT Score": 3.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1906661",
+      "Emp Name": "Anthony Marshall",
+      "Performance Score": 82,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2841038",
+      "Emp Name": "Mr. James Stanton",
+      "Performance Score": 88,
+      "CSAT Score": 4.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3895286",
+      "Emp Name": "Hayley Burch",
+      "Performance Score": 98,
+      "CSAT Score": 4.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5721327",
+      "Emp Name": "Mark Taylor",
+      "Performance Score": 81,
+      "CSAT Score": 4.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3773921",
+      "Emp Name": "Sandra Jackson",
+      "Performance Score": 86,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "6922412",
+      "Emp Name": "Julia Alexander",
+      "Performance Score": 87,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "6664962",
+      "Emp Name": "Michele Watkins",
+      "Performance Score": 93,
+      "CSAT Score": 3.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2527025",
+      "Emp Name": "Stacey Smith DVM",
+      "Performance Score": 84,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9675445",
+      "Emp Name": "Kimberly Mason",
+      "Performance Score": 93,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1514858",
+      "Emp Name": "Jason Smith",
+      "Performance Score": 93,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9965306",
+      "Emp Name": "Tonya Park",
+      "Performance Score": 85,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5151116",
+      "Emp Name": "Adam Lopez",
+      "Performance Score": 88,
+      "CSAT Score": 3.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4823799",
+      "Emp Name": "Kimberly Mccoy",
+      "Performance Score": 94,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3353920",
+      "Emp Name": "Barry Lawson",
+      "Performance Score": 98,
+      "CSAT Score": 4.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3494196",
+      "Emp Name": "Garrett Dunn",
+      "Performance Score": 83,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "8769515",
+      "Emp Name": "Karen Myers",
+      "Performance Score": 84,
+      "CSAT Score": 4.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4218454",
+      "Emp Name": "Derek Rivera",
+      "Performance Score": 81,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4217652",
+      "Emp Name": "James Lester",
+      "Performance Score": 75,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2849853",
+      "Emp Name": "Eric Cook",
+      "Performance Score": 91,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9724825",
+      "Emp Name": "Rebecca Rivera",
+      "Performance Score": 74,
+      "CSAT Score": 4.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "8838003",
+      "Emp Name": "Heather Blankenship",
+      "Performance Score": 94,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5495165",
+      "Emp Name": "Robin Smith",
+      "Performance Score": 100,
+      "CSAT Score": 4.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7855477",
+      "Emp Name": "James Fischer",
+      "Performance Score": 88,
+      "CSAT Score": 4.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3710279",
+      "Emp Name": "Reginald Madden",
+      "Performance Score": 80,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6927131",
+      "Emp Name": "Lisa Scott",
+      "Performance Score": 92,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4293456",
+      "Emp Name": "Gregory Cole",
+      "Performance Score": 80,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4975120",
+      "Emp Name": "Joshua Walters",
+      "Performance Score": 97,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1286518",
+      "Emp Name": "Ashlee Kelly",
+      "Performance Score": 87,
+      "CSAT Score": 4.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2458758",
+      "Emp Name": "Aaron Miller",
+      "Performance Score": 93,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5928496",
+      "Emp Name": "Kathryn Turner",
+      "Performance Score": 91,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7990826",
+      "Emp Name": "David Brown",
+      "Performance Score": 77,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5956264",
+      "Emp Name": "Eric Khan",
+      "Performance Score": 84,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2461075",
+      "Emp Name": "Debbie Mahoney",
+      "Performance Score": 81,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3584890",
+      "Emp Name": "Monique Cook",
+      "Performance Score": 79,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "3729897",
+      "Emp Name": "Leroy Wang",
+      "Performance Score": 73,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4011423",
+      "Emp Name": "Sheila Spence",
+      "Performance Score": 90,
+      "CSAT Score": 4.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3791438",
+      "Emp Name": "Andrew Wade",
+      "Performance Score": 90,
+      "CSAT Score": 4.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "6717641",
+      "Emp Name": "Alyssa Barron",
+      "Performance Score": 93,
+      "CSAT Score": 3.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4047263",
+      "Emp Name": "Elizabeth Lane",
+      "Performance Score": 76,
+      "CSAT Score": 3.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "2604614",
+      "Emp Name": "Nicole Herrera",
+      "Performance Score": 92,
+      "CSAT Score": 4.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7999648",
+      "Emp Name": "Joshua Davis",
+      "Performance Score": 82,
+      "CSAT Score": 4.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2198929",
+      "Emp Name": "Ashlee Mckenzie",
+      "Performance Score": 99,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1719718",
+      "Emp Name": "Charles Delacruz",
+      "Performance Score": 92,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9589887",
+      "Emp Name": "Taylor Wilson",
+      "Performance Score": 87,
+      "CSAT Score": 3.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7146361",
+      "Emp Name": "Rebecca Martin",
+      "Performance Score": 83,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9960624",
+      "Emp Name": "Brittany Blake",
+      "Performance Score": 71,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "7562139",
+      "Emp Name": "Lisa George",
+      "Performance Score": 93,
+      "CSAT Score": 3.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6711575",
+      "Emp Name": "Brandon Castaneda",
+      "Performance Score": 100,
+      "CSAT Score": 4.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3515077",
+      "Emp Name": "Patricia Miller",
+      "Performance Score": 86,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "7243504",
+      "Emp Name": "Dr. David Duran DDS",
+      "Performance Score": 92,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8098735",
+      "Emp Name": "Mark Burgess",
+      "Performance Score": 72,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7243557",
+      "Emp Name": "William Freeman",
+      "Performance Score": 75,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9248454",
+      "Emp Name": "Charles Hines",
+      "Performance Score": 76,
+      "CSAT Score": 4.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1346556",
+      "Emp Name": "Daniel Wall",
+      "Performance Score": 85,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1544848",
+      "Emp Name": "Karen Burke",
+      "Performance Score": 81,
+      "CSAT Score": 4.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "6442076",
+      "Emp Name": "Jennifer Howard",
+      "Performance Score": 75,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5925904",
+      "Emp Name": "Amanda Roy",
+      "Performance Score": 98,
+      "CSAT Score": 4.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4096926",
+      "Emp Name": "Jonathan Brown",
+      "Performance Score": 81,
+      "CSAT Score": 3.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9347061",
+      "Emp Name": "Andrew King",
+      "Performance Score": 93,
+      "CSAT Score": 4.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5873548",
+      "Emp Name": "Mr. Lawrence Martinez",
+      "Performance Score": 77,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7848449",
+      "Emp Name": "Robin Reed",
+      "Performance Score": 95,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9440909",
+      "Emp Name": "Gregory Mcgrath",
+      "Performance Score": 71,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7213060",
+      "Emp Name": "Tara Ross",
+      "Performance Score": 89,
+      "CSAT Score": 4.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9144454",
+      "Emp Name": "Stephanie Michael",
+      "Performance Score": 95,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4361523",
+      "Emp Name": "Eugene Hunter",
+      "Performance Score": 94,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5530515",
+      "Emp Name": "Andrew Clarke",
+      "Performance Score": 100,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9358466",
+      "Emp Name": "Maxwell Johnson",
+      "Performance Score": 72,
+      "CSAT Score": 4.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2166492",
+      "Emp Name": "Kenneth Casey",
+      "Performance Score": 93,
+      "CSAT Score": 4.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2757412",
+      "Emp Name": "Alexis Moore",
+      "Performance Score": 90,
+      "CSAT Score": 4.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5574298",
+      "Emp Name": "Timothy Myers",
+      "Performance Score": 79,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3766831",
+      "Emp Name": "Nancy Hall",
+      "Performance Score": 96,
+      "CSAT Score": 4.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9248604",
+      "Emp Name": "Joseph Phillips",
+      "Performance Score": 84,
+      "CSAT Score": 4.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9808808",
+      "Emp Name": "Matthew Stephens",
+      "Performance Score": 81,
+      "CSAT Score": 4.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8405285",
+      "Emp Name": "Mr. Billy Little",
+      "Performance Score": 85,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9772458",
+      "Emp Name": "Debra Pennington",
+      "Performance Score": 100,
+      "CSAT Score": 5.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5533315",
+      "Emp Name": "Jennifer Garcia",
+      "Performance Score": 94,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "9057029",
+      "Emp Name": "Ryan Patel",
+      "Performance Score": 88,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2692316",
+      "Emp Name": "Leah Harper",
+      "Performance Score": 92,
+      "CSAT Score": 3.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9932681",
+      "Emp Name": "Eddie Morrow",
+      "Performance Score": 91,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5592334",
+      "Emp Name": "Elizabeth Smith",
+      "Performance Score": 72,
+      "CSAT Score": 4.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "2195529",
+      "Emp Name": "Eric Ramos",
+      "Performance Score": 88,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3822531",
+      "Emp Name": "Eric Barrera",
+      "Performance Score": 93,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "6421797",
+      "Emp Name": "Crystal Huff",
+      "Performance Score": 78,
+      "CSAT Score": 4.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4346833",
+      "Emp Name": "Mark Obrien",
+      "Performance Score": 100,
+      "CSAT Score": 3.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1734499",
+      "Emp Name": "John Perez",
+      "Performance Score": 93,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "6824145",
+      "Emp Name": "Tammy Osborne",
+      "Performance Score": 70,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "4656954",
+      "Emp Name": "Aaron Ramos",
+      "Performance Score": 93,
+      "CSAT Score": 4.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8371454",
+      "Emp Name": "James Barnes",
+      "Performance Score": 95,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3499674",
+      "Emp Name": "Timothy Chapman",
+      "Performance Score": 97,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "3343626",
+      "Emp Name": "Jared Buck",
+      "Performance Score": 94,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9525679",
+      "Emp Name": "Michael Cannon",
+      "Performance Score": 70,
+      "CSAT Score": 4.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6265611",
+      "Emp Name": "James Rivera",
+      "Performance Score": 79,
+      "CSAT Score": 3.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7104351",
+      "Emp Name": "Rachael Ramirez",
+      "Performance Score": 72,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5070116",
+      "Emp Name": "Rachel Green",
+      "Performance Score": 76,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "3354430",
+      "Emp Name": "Terry Brennan",
+      "Performance Score": 85,
+      "CSAT Score": 4.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8176650",
+      "Emp Name": "Brittany Gonzales",
+      "Performance Score": 84,
+      "CSAT Score": 3.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1080328",
+      "Emp Name": "Julie Wright",
+      "Performance Score": 70,
+      "CSAT Score": 4.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1145319",
+      "Emp Name": "Kimberly Cruz",
+      "Performance Score": 79,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9918863",
+      "Emp Name": "Justin Williams",
+      "Performance Score": 77,
+      "CSAT Score": 3.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7969092",
+      "Emp Name": "Emily Johnson",
+      "Performance Score": 100,
+      "CSAT Score": 4.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "6901124",
+      "Emp Name": "Sara Hill",
+      "Performance Score": 98,
+      "CSAT Score": 4.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4261710",
+      "Emp Name": "Shane Fischer",
+      "Performance Score": 92,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "4219344",
+      "Emp Name": "Matthew Ward",
+      "Performance Score": 79,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1955973",
+      "Emp Name": "Felicia Jones",
+      "Performance Score": 72,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "3823287",
+      "Emp Name": "Edgar Jenkins",
+      "Performance Score": 87,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3881543",
+      "Emp Name": "Jennifer Bell",
+      "Performance Score": 81,
+      "CSAT Score": 3.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2065639",
+      "Emp Name": "Richard Sandoval",
+      "Performance Score": 73,
+      "CSAT Score": 4.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7924959",
+      "Emp Name": "Jessica Wilson",
+      "Performance Score": 89,
+      "CSAT Score": 3.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7698043",
+      "Emp Name": "Cathy Fischer",
+      "Performance Score": 80,
+      "CSAT Score": 3.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2297610",
+      "Emp Name": "Jacqueline Turner",
+      "Performance Score": 92,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "4592005",
+      "Emp Name": "Curtis Estes",
+      "Performance Score": 76,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8952193",
+      "Emp Name": "Richard Young",
+      "Performance Score": 92,
+      "CSAT Score": 3.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8187167",
+      "Emp Name": "Laura Harper",
+      "Performance Score": 95,
+      "CSAT Score": 4.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "1530606",
+      "Emp Name": "Elijah Carlson",
+      "Performance Score": 84,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "2258756",
+      "Emp Name": "Calvin Palmer",
+      "Performance Score": 85,
+      "CSAT Score": 4.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7618116",
+      "Emp Name": "Jacob Williams",
+      "Performance Score": 75,
+      "CSAT Score": 3.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7003907",
+      "Emp Name": "Sarah Moore",
+      "Performance Score": 72,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2555369",
+      "Emp Name": "Leslie Dixon",
+      "Performance Score": 100,
+      "CSAT Score": 3.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1398674",
+      "Emp Name": "Melinda Giles",
+      "Performance Score": 94,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9094489",
+      "Emp Name": "Monica Martin",
+      "Performance Score": 97,
+      "CSAT Score": 4.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8974479",
+      "Emp Name": "Deborah Clay",
+      "Performance Score": 91,
+      "CSAT Score": 4.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4485305",
+      "Emp Name": "Jessica Riley",
+      "Performance Score": 84,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8600232",
+      "Emp Name": "Mary Morgan",
+      "Performance Score": 71,
+      "CSAT Score": 3.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5412634",
+      "Emp Name": "Taylor Sanchez",
+      "Performance Score": 96,
+      "CSAT Score": 3.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7808681",
+      "Emp Name": "Stacie Taylor",
+      "Performance Score": 93,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9044142",
+      "Emp Name": "Jade Abbott",
+      "Performance Score": 87,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6492300",
+      "Emp Name": "Adam Edwards",
+      "Performance Score": 98,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4670629",
+      "Emp Name": "Dorothy George",
+      "Performance Score": 79,
+      "CSAT Score": 3.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3552970",
+      "Emp Name": "Mr. Stephen Bray",
+      "Performance Score": 74,
+      "CSAT Score": 3.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7549286",
+      "Emp Name": "Joseph Wilson",
+      "Performance Score": 76,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7603355",
+      "Emp Name": "Jacob Woods",
+      "Performance Score": 91,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5746137",
+      "Emp Name": "Bradley Wood",
+      "Performance Score": 98,
+      "CSAT Score": 3.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2887716",
+      "Emp Name": "James Williams",
+      "Performance Score": 85,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5220873",
+      "Emp Name": "Laura Bullock",
+      "Performance Score": 94,
+      "CSAT Score": 3.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "8281782",
+      "Emp Name": "Shawn Bell",
+      "Performance Score": 72,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8442473",
+      "Emp Name": "Sara Johnson",
+      "Performance Score": 100,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1444756",
+      "Emp Name": "Travis Baxter",
+      "Performance Score": 97,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4698163",
+      "Emp Name": "Ryan Johnson",
+      "Performance Score": 78,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "3472045",
+      "Emp Name": "Ann Hall MD",
+      "Performance Score": 88,
+      "CSAT Score": 4.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "8637831",
+      "Emp Name": "Carol Lewis",
+      "Performance Score": 71,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "2218390",
+      "Emp Name": "Amanda Gutierrez",
+      "Performance Score": 86,
+      "CSAT Score": 3.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1940145",
+      "Emp Name": "Jason Davila Jr.",
+      "Performance Score": 88,
+      "CSAT Score": 4.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5753858",
+      "Emp Name": "Samuel Harrison",
+      "Performance Score": 91,
+      "CSAT Score": 3.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7479431",
+      "Emp Name": "Mary Cole",
+      "Performance Score": 99,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5688138",
+      "Emp Name": "Mary Campbell",
+      "Performance Score": 75,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1398653",
+      "Emp Name": "Adam Johnson",
+      "Performance Score": 90,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "3713518",
+      "Emp Name": "Jaime Whitney",
+      "Performance Score": 95,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "3265917",
+      "Emp Name": "Lori Jacobs",
+      "Performance Score": 79,
+      "CSAT Score": 4.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "7282772",
+      "Emp Name": "Lawrence Hendricks",
+      "Performance Score": 99,
+      "CSAT Score": 4.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "4176327",
+      "Emp Name": "Gerald Garcia",
+      "Performance Score": 93,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2689398",
+      "Emp Name": "Lisa Nolan",
+      "Performance Score": 83,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9176844",
+      "Emp Name": "Pamela Blanchard",
+      "Performance Score": 73,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1093362",
+      "Emp Name": "Christine Thompson",
+      "Performance Score": 100,
+      "CSAT Score": 3.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4710491",
+      "Emp Name": "Kaitlyn Ellis",
+      "Performance Score": 75,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8750688",
+      "Emp Name": "Erin Wagner",
+      "Performance Score": 93,
+      "CSAT Score": 4.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8888215",
+      "Emp Name": "Margaret Holmes",
+      "Performance Score": 85,
+      "CSAT Score": 3.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2693845",
+      "Emp Name": "Vanessa Myers",
+      "Performance Score": 100,
+      "CSAT Score": 3.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4171709",
+      "Emp Name": "Julian Hanson",
+      "Performance Score": 82,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5410506",
+      "Emp Name": "Matthew Kirby",
+      "Performance Score": 94,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1304812",
+      "Emp Name": "Riley Thompson",
+      "Performance Score": 93,
+      "CSAT Score": 4.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9753692",
+      "Emp Name": "Alison Kline",
+      "Performance Score": 89,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "6951638",
+      "Emp Name": "Diana Berry",
+      "Performance Score": 90,
+      "CSAT Score": 4.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4961084",
+      "Emp Name": "Richard Bates",
+      "Performance Score": 73,
+      "CSAT Score": 4.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2540414",
+      "Emp Name": "Michael Hutchinson",
+      "Performance Score": 91,
+      "CSAT Score": 3.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2023817",
+      "Emp Name": "Jenna Wilson",
+      "Performance Score": 81,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "1256401",
+      "Emp Name": "Sherry Michael",
+      "Performance Score": 72,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9090690",
+      "Emp Name": "Jessica Patton DDS",
+      "Performance Score": 95,
+      "CSAT Score": 3.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "6409754",
+      "Emp Name": "James Davis",
+      "Performance Score": 97,
+      "CSAT Score": 4.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2053050",
+      "Emp Name": "Maureen Wilson",
+      "Performance Score": 72,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5520996",
+      "Emp Name": "Jeremy King",
+      "Performance Score": 99,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4269881",
+      "Emp Name": "Lacey Phillips",
+      "Performance Score": 71,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3805925",
+      "Emp Name": "Jeanette Cruz",
+      "Performance Score": 84,
+      "CSAT Score": 3.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7495224",
+      "Emp Name": "Johnny Miller",
+      "Performance Score": 78,
+      "CSAT Score": 3.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3263196",
+      "Emp Name": "Megan Keller",
+      "Performance Score": 95,
+      "CSAT Score": 4.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9126130",
+      "Emp Name": "Margaret Walsh",
+      "Performance Score": 92,
+      "CSAT Score": 3.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2586729",
+      "Emp Name": "Julie Daniel",
+      "Performance Score": 93,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4065619",
+      "Emp Name": "Ross Brandt",
+      "Performance Score": 74,
+      "CSAT Score": 4.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2543488",
+      "Emp Name": "Lynn Avery",
+      "Performance Score": 85,
+      "CSAT Score": 4.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "7735016",
+      "Emp Name": "Sydney Gray",
+      "Performance Score": 84,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7306134",
+      "Emp Name": "Mr. Russell Butler",
+      "Performance Score": 100,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5262300",
+      "Emp Name": "April Anthony",
+      "Performance Score": 98,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5561551",
+      "Emp Name": "Angela Rivera",
+      "Performance Score": 84,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2056404",
+      "Emp Name": "Jeffery Warner",
+      "Performance Score": 98,
+      "CSAT Score": 4.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7457039",
+      "Emp Name": "Dean Miller",
+      "Performance Score": 99,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6698633",
+      "Emp Name": "Thomas Cox",
+      "Performance Score": 74,
+      "CSAT Score": 3.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "4718853",
+      "Emp Name": "Laurie Kerr",
+      "Performance Score": 88,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9534598",
+      "Emp Name": "Charles Meza DDS",
+      "Performance Score": 91,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2770730",
+      "Emp Name": "Catherine Vincent",
+      "Performance Score": 90,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6005600",
+      "Emp Name": "Lisa Koch",
+      "Performance Score": 80,
+      "CSAT Score": 4.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2675798",
+      "Emp Name": "Raymond Mcpherson",
+      "Performance Score": 75,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9072629",
+      "Emp Name": "Tamara Sullivan",
+      "Performance Score": 70,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3546456",
+      "Emp Name": "Holly Rich",
+      "Performance Score": 79,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1328752",
+      "Emp Name": "Lisa Ramirez",
+      "Performance Score": 97,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4478519",
+      "Emp Name": "Samantha Lee",
+      "Performance Score": 83,
+      "CSAT Score": 4.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2209572",
+      "Emp Name": "Kayla Hunt",
+      "Performance Score": 75,
+      "CSAT Score": 4.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3404080",
+      "Emp Name": "Michael White",
+      "Performance Score": 91,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "3526176",
+      "Emp Name": "Phillip Raymond",
+      "Performance Score": 91,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1321957",
+      "Emp Name": "Douglas Lawson",
+      "Performance Score": 90,
+      "CSAT Score": 4.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7462764",
+      "Emp Name": "Anthony Suarez",
+      "Performance Score": 99,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8346179",
+      "Emp Name": "Susan Smith",
+      "Performance Score": 70,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9228681",
+      "Emp Name": "Christopher Rice",
+      "Performance Score": 82,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5019805",
+      "Emp Name": "Mr. Jose Long MD",
+      "Performance Score": 100,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "9549723",
+      "Emp Name": "Scott Hunter",
+      "Performance Score": 92,
+      "CSAT Score": 4.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3301941",
+      "Emp Name": "Jennifer Cook",
+      "Performance Score": 89,
+      "CSAT Score": 4.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7270278",
+      "Emp Name": "Frank Li",
+      "Performance Score": 85,
+      "CSAT Score": 3.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8359656",
+      "Emp Name": "Sydney Huerta",
+      "Performance Score": 97,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3225983",
+      "Emp Name": "Shawn Foster",
+      "Performance Score": 95,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3157051",
+      "Emp Name": "Gail Banks",
+      "Performance Score": 79,
+      "CSAT Score": 3.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1948126",
+      "Emp Name": "Samuel Peterson",
+      "Performance Score": 83,
+      "CSAT Score": 4.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2895335",
+      "Emp Name": "Mitchell White",
+      "Performance Score": 91,
+      "CSAT Score": 4.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2028991",
+      "Emp Name": "Patricia Young",
+      "Performance Score": 92,
+      "CSAT Score": 3.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "2029554",
+      "Emp Name": "Amanda Durham MD",
+      "Performance Score": 77,
+      "CSAT Score": 4.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5986102",
+      "Emp Name": "Lori Phillips",
+      "Performance Score": 100,
+      "CSAT Score": 3.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8249432",
+      "Emp Name": "Taylor Moss",
+      "Performance Score": 83,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5591048",
+      "Emp Name": "Melissa Aguilar",
+      "Performance Score": 89,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5329037",
+      "Emp Name": "Lisa Thompson",
+      "Performance Score": 92,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5321343",
+      "Emp Name": "Leslie Maldonado",
+      "Performance Score": 93,
+      "CSAT Score": 3.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "8387496",
+      "Emp Name": "James Lynch",
+      "Performance Score": 85,
+      "CSAT Score": 3.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2676542",
+      "Emp Name": "Denise Miller",
+      "Performance Score": 82,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4945944",
+      "Emp Name": "Susan Espinoza",
+      "Performance Score": 72,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "6964972",
+      "Emp Name": "Jessica Foster",
+      "Performance Score": 83,
+      "CSAT Score": 3.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "3745998",
+      "Emp Name": "Danielle Smith",
+      "Performance Score": 77,
+      "CSAT Score": 4.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "4573895",
+      "Emp Name": "Gary Cook",
+      "Performance Score": 75,
+      "CSAT Score": 4.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6608424",
+      "Emp Name": "Brittney Salazar",
+      "Performance Score": 96,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7947723",
+      "Emp Name": "Traci Gutierrez",
+      "Performance Score": 83,
+      "CSAT Score": 4.3,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "7052054",
+      "Emp Name": "Wanda Lopez",
+      "Performance Score": 73,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6000248",
+      "Emp Name": "Richard Johnson",
+      "Performance Score": 81,
+      "CSAT Score": 4.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9234304",
+      "Emp Name": "Jacqueline Meza",
+      "Performance Score": 87,
+      "CSAT Score": 4.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1107376",
+      "Emp Name": "Gregory Jordan",
+      "Performance Score": 75,
+      "CSAT Score": 4.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2705065",
+      "Emp Name": "Todd Murray",
+      "Performance Score": 99,
+      "CSAT Score": 5.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5120674",
+      "Emp Name": "Anthony Jacobs",
+      "Performance Score": 83,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4111993",
+      "Emp Name": "Hunter Jackson",
+      "Performance Score": 85,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2041590",
+      "Emp Name": "Gary Rodriguez",
+      "Performance Score": 76,
+      "CSAT Score": 4.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6996897",
+      "Emp Name": "Amy Holder",
+      "Performance Score": 72,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2745358",
+      "Emp Name": "Sean Bright",
+      "Performance Score": 80,
+      "CSAT Score": 4.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "9434639",
+      "Emp Name": "Jason Shaw",
+      "Performance Score": 94,
+      "CSAT Score": 4.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "9053023",
+      "Emp Name": "Brittany Caldwell",
+      "Performance Score": 70,
+      "CSAT Score": 3.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "9167974",
+      "Emp Name": "Donna Woods",
+      "Performance Score": 94,
+      "CSAT Score": 4.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5528709",
+      "Emp Name": "Matthew Reilly",
+      "Performance Score": 83,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "4003667",
+      "Emp Name": "Robert Nguyen DDS",
+      "Performance Score": 99,
+      "CSAT Score": 3.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "5403622",
+      "Emp Name": "Russell Rivera",
+      "Performance Score": 88,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4925301",
+      "Emp Name": "Timothy Howard",
+      "Performance Score": 86,
+      "CSAT Score": 4.5,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5837328",
+      "Emp Name": "Justin Gonzalez",
+      "Performance Score": 100,
+      "CSAT Score": 3.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "5313991",
+      "Emp Name": "Jacob Thomas",
+      "Performance Score": 77,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3540605",
+      "Emp Name": "Susan Williams",
+      "Performance Score": 85,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8171046",
+      "Emp Name": "Robert White",
+      "Performance Score": 87,
+      "CSAT Score": 4.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "8812772",
+      "Emp Name": "Amy Ford",
+      "Performance Score": 96,
+      "CSAT Score": 5.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "5228054",
+      "Emp Name": "Patricia Burgess",
+      "Performance Score": 97,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9322200",
+      "Emp Name": "Gabrielle Davidson",
+      "Performance Score": 77,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2612530",
+      "Emp Name": "Dennis Hernandez",
+      "Performance Score": 94,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3683338",
+      "Emp Name": "William Barron",
+      "Performance Score": 70,
+      "CSAT Score": 3.9,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "6893384",
+      "Emp Name": "Colleen Downs",
+      "Performance Score": 93,
+      "CSAT Score": 4.1,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "8391011",
+      "Emp Name": "Jennifer Estes",
+      "Performance Score": 77,
+      "CSAT Score": 4.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "6634552",
+      "Emp Name": "Charles Flynn",
+      "Performance Score": 100,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1376871",
+      "Emp Name": "Dalton Williams",
+      "Performance Score": 99,
+      "CSAT Score": 5.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2574055",
+      "Emp Name": "Jordan Mann",
+      "Performance Score": 91,
+      "CSAT Score": 4.4,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "2156080",
+      "Emp Name": "Gwendolyn Evans",
+      "Performance Score": 87,
+      "CSAT Score": 3.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "9563910",
+      "Emp Name": "Nicole Finley",
+      "Performance Score": 78,
+      "CSAT Score": 4.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6755408",
+      "Emp Name": "Gregory Moore",
+      "Performance Score": 75,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "4160848",
+      "Emp Name": "Amber Goodwin",
+      "Performance Score": 92,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "6426807",
+      "Emp Name": "Anthony Smith",
+      "Performance Score": 99,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2974537",
+      "Emp Name": "Ricky Good",
+      "Performance Score": 73,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "7905511",
+      "Emp Name": "Victoria Ward",
+      "Performance Score": 83,
+      "CSAT Score": 4.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "4617809",
+      "Emp Name": "Heather Sanders",
+      "Performance Score": 79,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7052377",
+      "Emp Name": "Justin Holt",
+      "Performance Score": 95,
+      "CSAT Score": 3.0,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "9997311",
+      "Emp Name": "Kelly Bailey",
+      "Performance Score": 100,
+      "CSAT Score": 3.2,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "9480027",
+      "Emp Name": "Kim Collins",
+      "Performance Score": 83,
+      "CSAT Score": 4.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5282254",
+      "Emp Name": "Ricardo Lin",
+      "Performance Score": 70,
+      "CSAT Score": 3.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1763509",
+      "Emp Name": "Kimberly Davis",
+      "Performance Score": 70,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8070979",
+      "Emp Name": "Michael Rogers",
+      "Performance Score": 98,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "3907394",
+      "Emp Name": "Samuel Martin",
+      "Performance Score": 76,
+      "CSAT Score": 5.0,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "8559082",
+      "Emp Name": "Belinda Chen",
+      "Performance Score": 82,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9621856",
+      "Emp Name": "Barry Chavez",
+      "Performance Score": 70,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "1059644",
+      "Emp Name": "Kyle Cain",
+      "Performance Score": 97,
+      "CSAT Score": 3.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8207401",
+      "Emp Name": "Elizabeth Chavez",
+      "Performance Score": 71,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2476681",
+      "Emp Name": "Carolyn Harvey",
+      "Performance Score": 99,
+      "CSAT Score": 3.8,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "8696674",
+      "Emp Name": "Brenda Hamilton",
+      "Performance Score": 75,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "1961621",
+      "Emp Name": "Kathleen Johnson",
+      "Performance Score": 71,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1944345",
+      "Emp Name": "Hannah Glass",
+      "Performance Score": 89,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "2809312",
+      "Emp Name": "Kathleen Duncan",
+      "Performance Score": 93,
+      "CSAT Score": 4.5,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "6397898",
+      "Emp Name": "Craig Joseph",
+      "Performance Score": 70,
+      "CSAT Score": 4.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7983162",
+      "Emp Name": "Robert Knox",
+      "Performance Score": 91,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1560194",
+      "Emp Name": "Robert Brown",
+      "Performance Score": 96,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2039242",
+      "Emp Name": "Arthur Burns",
+      "Performance Score": 97,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8956566",
+      "Emp Name": "Christopher Andrews",
+      "Performance Score": 86,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "3735190",
+      "Emp Name": "Nicole Gonzales",
+      "Performance Score": 95,
+      "CSAT Score": 4.2,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9164101",
+      "Emp Name": "Laurie Dean",
+      "Performance Score": 78,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "9353335",
+      "Emp Name": "Dale Allen",
+      "Performance Score": 89,
+      "CSAT Score": 3.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "6497167",
+      "Emp Name": "Jessica Pineda",
+      "Performance Score": 84,
+      "CSAT Score": 3.6,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3669910",
+      "Emp Name": "James Lyons",
+      "Performance Score": 86,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "5541577",
+      "Emp Name": "Donald Hughes",
+      "Performance Score": 98,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "4294089",
+      "Emp Name": "Andrew Nelson",
+      "Performance Score": 97,
+      "CSAT Score": 4.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "7674164",
+      "Emp Name": "Yesenia Green",
+      "Performance Score": 74,
+      "CSAT Score": 3.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "9876723",
+      "Emp Name": "Maria Roberson",
+      "Performance Score": 93,
+      "CSAT Score": 3.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "4257895",
+      "Emp Name": "Tanya Juarez",
+      "Performance Score": 94,
+      "CSAT Score": 4.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4356206",
+      "Emp Name": "Sarah Gregory",
+      "Performance Score": 84,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5479352",
+      "Emp Name": "Mark Hess",
+      "Performance Score": 94,
+      "CSAT Score": 3.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8290934",
+      "Emp Name": "James Yates MD",
+      "Performance Score": 97,
+      "CSAT Score": 4.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "8947425",
+      "Emp Name": "Brandon Walker",
+      "Performance Score": 90,
+      "CSAT Score": 3.7,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "3548388",
+      "Emp Name": "Janet Medina",
+      "Performance Score": 71,
+      "CSAT Score": 3.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "1912862",
+      "Emp Name": "Jay Golden",
+      "Performance Score": 77,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "6458045",
+      "Emp Name": "Denise Warner",
+      "Performance Score": 100,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5744159",
+      "Emp Name": "Andrea Holmes",
+      "Performance Score": 81,
+      "CSAT Score": 3.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2150656",
+      "Emp Name": "Michelle Ross",
+      "Performance Score": 93,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "7768357",
+      "Emp Name": "Matthew Jones",
+      "Performance Score": 72,
+      "CSAT Score": 4.0,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "4685443",
+      "Emp Name": "Amanda Ponce",
+      "Performance Score": 76,
+      "CSAT Score": 3.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "6663953",
+      "Emp Name": "Steven Barnes",
+      "Performance Score": 75,
+      "CSAT Score": 3.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4973913",
+      "Emp Name": "Richard Carter",
+      "Performance Score": 79,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "7725891",
+      "Emp Name": "Deborah Malone",
+      "Performance Score": 73,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "4350355",
+      "Emp Name": "Mary Howell",
+      "Performance Score": 94,
+      "CSAT Score": 4.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "5859769",
+      "Emp Name": "Stephanie White",
+      "Performance Score": 75,
+      "CSAT Score": 3.9,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "8324452",
+      "Emp Name": "Mary Morales",
+      "Performance Score": 98,
+      "CSAT Score": 3.3,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Shows initiative and takes ownership of tasks."
+    },
+    {
+      "Emp Number": "1768098",
+      "Emp Name": "Charlotte Norris",
+      "Performance Score": 72,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "6353260",
+      "Emp Name": "Gregory Rivera",
+      "Performance Score": 86,
+      "CSAT Score": 3.6,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "8252211",
+      "Emp Name": "Jennifer Williams DVM",
+      "Performance Score": 88,
+      "CSAT Score": 4.4,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "1666738",
+      "Emp Name": "Christine Thomas",
+      "Performance Score": 77,
+      "CSAT Score": 4.7,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9727600",
+      "Emp Name": "Tracey Moreno",
+      "Performance Score": 100,
+      "CSAT Score": 4.1,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9740422",
+      "Emp Name": "Thomas Shaw",
+      "Performance Score": 97,
+      "CSAT Score": 3.8,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "2470692",
+      "Emp Name": "Eduardo Walker",
+      "Performance Score": 97,
+      "CSAT Score": 3.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "9956563",
+      "Emp Name": "Kelly Johnson",
+      "Performance Score": 92,
+      "CSAT Score": 4.3,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    },
+    {
+      "Emp Number": "6285595",
+      "Emp Name": "Linda Bailey",
+      "Performance Score": 92,
+      "CSAT Score": 4.4,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Needs improvement in communication and collaboration."
+    },
+    {
+      "Emp Number": "3106029",
+      "Emp Name": "Virginia Padilla",
+      "Performance Score": 95,
+      "CSAT Score": 4.2,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "1024199",
+      "Emp Name": "Kelly Gates",
+      "Performance Score": 70,
+      "CSAT Score": 4.8,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "1929077",
+      "Emp Name": "Tracey Anderson",
+      "Performance Score": 94,
+      "CSAT Score": 3.7,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7654053",
+      "Emp Name": "Juan Ritter",
+      "Performance Score": 97,
+      "CSAT Score": 4.6,
+      "Customer": "OLM",
+      "Performance Review Text (Manager)": "Exceeds expectations in project delivery and stakeholder management."
+    },
+    {
+      "Emp Number": "6633239",
+      "Emp Name": "Samantha Brown",
+      "Performance Score": 71,
+      "CSAT Score": 4.1,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "7071722",
+      "Emp Name": "Eric Webb",
+      "Performance Score": 91,
+      "CSAT Score": 4.5,
+      "Customer": "ASRNT",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "2520034",
+      "Emp Name": "Karen Cole",
+      "Performance Score": 87,
+      "CSAT Score": 4.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Consistently meets expectations and delivers high-quality work."
+    },
+    {
+      "Emp Number": "4654909",
+      "Emp Name": "Matthew Mcgrath",
+      "Performance Score": 74,
+      "CSAT Score": 3.9,
+      "Customer": "DISCV",
+      "Performance Review Text (Manager)": "Demonstrates strong leadership and problem-solving skills."
+    }
+  ]
+}
