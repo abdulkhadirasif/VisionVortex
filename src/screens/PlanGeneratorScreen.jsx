@@ -73,7 +73,7 @@ const CoursesPage = ({ courses, onSelectCourse, loading }) => (
                 Course on: {course.course || ""}
               </h3>
               <p className="card-duration">
-                Duration: {course.duration || ""} months
+                Duration: {course.duration || ""} 
               </p>
               <p className="card-click-hint">
                 Goal: {course.goal || ""}
