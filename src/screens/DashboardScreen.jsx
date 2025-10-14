@@ -75,7 +75,7 @@ const DashboardScreen = () => {
       {/* Header Section */}
       <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="dashboard-header">
         <h1 className="dashboard-title">
-          Welcome back, <span className="user-name">{user?.fullName || 'User'}</span>!
+          Welcome back!
         </h1>
         <p className="dashboard-subtitle">
           Your comprehensive performance and growth management dashboard
@@ -134,6 +134,11 @@ const DashboardScreen = () => {
           margin: 0 auto 40px;
           text-align: center;
         }
+          .dashboard-container a {
+  text-decoration: none; /* removes underline */
+  color: inherit; /* keeps text color the same */
+}
+
         @media(min-width: 768px) {
           .dashboard-header { text-align: left; }
         }
