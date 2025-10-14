@@ -1,4 +1,4 @@
-import { useState, useEffect, useContext } from "react";
+import { useState } from "react";
 import { motion } from "framer-motion";
 import {
   Radar,
@@ -11,80 +11,113 @@ import {
 import axios from "axios";
 import { useGlobal } from "../contexts/GlobalContext.jsx";
 
-// Dummy fallback data
-const dummyData = {
-  technical: [
-    { skill: "Programming", strength: 85, gap: 15 },
-    { skill: "System Design", strength: 78, gap: 22 },
-    { skill: "Data Structures", strength: 80, gap: 20 },
-    { skill: "Problem Solving", strength: 88, gap: 12 },
-  ],
-  behavioral: [
-    { skill: "Leadership", strength: 90, gap: 10 },
-    { skill: "Communication", strength: 92, gap: 8 },
-    { skill: "Teamwork", strength: 86, gap: 14 },
-    { skill: "Adaptability", strength: 82, gap: 18 },
-  ],
-  domain: [
-    { skill: "Finance Domain", strength: 84, gap: 16 },
-    { skill: "Compliance", strength: 76, gap: 24 },
-    { skill: "Customer Insights", strength: 88, gap: 12 },
-    { skill: "Market Trends", strength: 80, gap: 20 },
-  ],
-};
 
 const AIAnalysisScreen = () => {
-  const { backendUrl, userRole, employeeNumber } = useGlobal();
+  const { backendUrl, employeeNumber, selectedRole } = useGlobal();
   const [isAnalyzing, setIsAnalyzing] = useState(false);
-  const [displayedText, setDisplayedText] = useState("");
   const [showResults, setShowResults] = useState(false);
-  const [analysisData, setAnalysisData] = useState(dummyData);
+  const [displayedText, setDisplayedText] = useState("");
+  const [analysisData, setAnalysisData] = useState({
+    technical: [],
+    behavioral: [],
+    domain: [],
+  });
+  const [summaries, setSummaries] = useState({
+    technical: "",
+    behavioral: "",
+    domain: "",
+  });
+  const [employeeName, setEmployeeName] = useState("");
+  const [role, setRole] = useState("");
 
   const analysisText = "Analyzing performance data and extracting key competencies...";
 
-  // Text animation for analysis
-  useEffect(() => {
-    if (isAnalyzing) {
-      let index = 0;
-      const interval = setInterval(() => {
-        setDisplayedText(analysisText.slice(0, index));
-        index++;
-        if (index > analysisText.length) {
-          clearInterval(interval);
-          fetchAnalysis();
-        }
-      }, 40);
-      return () => clearInterval(interval);
-    }
-  }, [isAnalyzing]);
+  // Transform metrics_raw into array of {skill, strength, gap}
+const transformMetrics = (metricsRaw) => {
+  if (!metricsRaw) return [];
+  const result = [];
 
-  // Fetch API data
+  // Check if it's JSON-like (has braces or quotes)
+  const isJsonLike = metricsRaw.trim().startsWith("{") || metricsRaw.includes("'");
+
+  if (isJsonLike) {
+    // Replace single quotes with double quotes for valid JSON
+    const jsonString = metricsRaw
+      .replace(/'/g, '"')
+      .replace(/,\s*}/g, "}") // remove trailing commas
+      .replace(/,\s*$/g, ""); // remove trailing comma at end
+
+    try {
+      const obj = JSON.parse(jsonString);
+      for (const key in obj) {
+        if (!obj.hasOwnProperty(key)) continue;
+        const value = parseInt(obj[key].toString().replace("%", "").trim());
+        result.push({ skill: key, strength: value, gap: 100 - value });
+      }
+    } catch (err) {
+      console.warn("Failed to parse JSON metrics:", metricsRaw, err);
+    }
+  } else {
+    // Semicolon-separated key: value pairs
+    const parts = metricsRaw.split(";").map((p) => p.trim()).filter(Boolean);
+    parts.forEach((part) => {
+      const colonIndex = part.indexOf(":");
+      if (colonIndex === -1) return;
+      const key = part.slice(0, colonIndex).trim();
+      const value = part.slice(colonIndex + 1).replace("%", "").trim();
+      const strength = parseInt(value);
+      result.push({ skill: key, strength, gap: 100 - strength });
+    });
+  }
+
+  return result;
+};
+
+
+
   const fetchAnalysis = async () => {
+    setIsAnalyzing(true);
+    setShowResults(false);
+    setDisplayedText(analysisText);
+
     try {
       const response = await axios.post(`${backendUrl}/analyze`, {
-        employeeNumber: employeeNumber,
+        employee_id: employeeNumber,
+        role: (selectedRole || "").toLowerCase(),
       });
 
       const apiData = response.data;
-      setAnalysisData(apiData || dummyData); // fallback if empty
-    } catch (error) {
-      console.error("Error fetching AI analysis:", error);
-      setAnalysisData(dummyData);
-    } finally {
+
+      setEmployeeName(apiData.EmployeeName || "");
+      setRole(apiData.Role || "");
+
+      setAnalysisData({
+        technical: transformMetrics(apiData.Technical?.metrics_raw),
+        behavioral: transformMetrics(apiData.Behavioral?.metrics_raw),
+        domain: transformMetrics(apiData.Domain?.metrics_raw),
+      });
+
+      setSummaries({
+        technical: apiData.Technical?.Summary || "",
+        behavioral: apiData.Behavioral?.Summary || "",
+        domain: apiData.Domain?.Summary || "",
+      });
+
       setTimeout(() => {
         setIsAnalyzing(false);
         setShowResults(true);
-      }, 800);
+      }, 1000);
+    } catch (error) {
+      console.error("Error fetching AI analysis:", error);
+      setIsAnalyzing(false);
     }
   };
 
   const handleAnalyze = () => {
-    setIsAnalyzing(true);
-    setShowResults(false);
-    setDisplayedText("");
+    fetchAnalysis();
   };
 
-  // Chart transformation
+  // Radar chart formatter
   const radarData = (segment) =>
     segment.map((item) => ({
       subject: item.skill,
@@ -92,29 +125,18 @@ const AIAnalysisScreen = () => {
       fullMark: 100,
     }));
 
-  const getRecommendation = (segment) => {
-    const avg = segment.reduce((sum, s) => sum + s.strength, 0) / segment.length;
-    if (avg >= 85)
-      return "Excellent performance — continue consistent engagement and mentorship.";
-    if (avg >= 75)
-      return "Strong core skills — focus on refining weaker areas through project exposure.";
-    return "Improvement needed — prioritize training and skill development in this area.";
-  };
-
   return (
     <div className="ai-container">
       {/* Header */}
-      <motion.div
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="ai-header"
-      >
+      <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} className="ai-header">
         <h1 className="ai-title">AI Skills Analysis</h1>
         <p className="ai-subtitle">
           Breakdown of competencies across Technical, Behavioral, and Domain skills
         </p>
         <p className="ai-role">
-          <strong>Role:</strong> {userRole || "Employee"} | <strong>ID:</strong> {employeeNumber || "N/A"}
+          <strong>Name:</strong> {employeeName || "Employee"} |{" "}
+          <strong>Role:</strong> {role || "Employee"} |{" "}
+          <strong>ID:</strong> {employeeNumber || "N/A"}
         </p>
       </motion.div>
 
@@ -132,119 +154,74 @@ const AIAnalysisScreen = () => {
         </motion.button>
       </div>
 
-      {/* Analyzing animation */}
+      {/* Loading Page */}
       {isAnalyzing && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          className="analyzing-box"
-        >
-          <motion.div
-            animate={{ rotate: 360 }}
-            transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
-            className="gear-icon"
-          >
+        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="analyzing-box">
+          <motion.div animate={{ rotate: 360 }} transition={{ duration: 2, repeat: Infinity, ease: "linear" }} className="gear-icon">
             ⚙️
           </motion.div>
           <p className="analyzing-text">
             {displayedText}
-            <motion.span
-              animate={{ opacity: [1, 0] }}
-              transition={{ duration: 0.5, repeat: Infinity }}
-            >
+            <motion.span animate={{ opacity: [1, 0] }} transition={{ duration: 0.5, repeat: Infinity }}>
               |
             </motion.span>
           </p>
         </motion.div>
       )}
 
-      {/* Results */}
+      {/* Results Section */}
       {showResults && (
         <div className="results-column">
-          {Object.entries(analysisData).map(([category, data], index) => (
-            <motion.div
-              key={category}
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 + index * 0.2 }}
-              className="results-card"
-            >
-              <h2 className="results-title">
-                {category.charAt(0).toUpperCase() + category.slice(1)} Skills
-              </h2>
-              <ResponsiveContainer width="100%" height={350}>
-                <RadarChart data={radarData(data)}>
-                  <PolarGrid stroke="#e2e8f0" />
-                  <PolarAngleAxis
-                    dataKey="subject"
-                    tick={{ fill: "#475569", fontSize: 12 }}
-                  />
-                  <PolarRadiusAxis
-                    angle={90}
-                    domain={[0, 100]}
-                    tick={{ fill: "#94a3b8", fontSize: 11 }}
-                  />
-                  <Radar
-                    name="Strength"
-                    dataKey="value"
-                    stroke="#3b82f6"
-                    fill="#3b82f6"
-                    fillOpacity={0.6}
-                  />
-                </RadarChart>
-              </ResponsiveContainer>
+          {["technical", "behavioral", "domain"].map((category, index) => {
+            const data = analysisData[category];
+            const summary = summaries[category];
+            if (!data || data.length === 0) return null;
+            return (
+              <motion.div key={category} initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 + index * 0.2 }} className="results-card">
+                <h2 className="results-title">{category.charAt(0).toUpperCase() + category.slice(1)} Skills</h2>
+                <ResponsiveContainer width="100%" height={350}>
+                  <RadarChart data={radarData(data)}>
+                    <PolarGrid stroke="#e2e8f0" />
+                    <PolarAngleAxis dataKey="subject" tick={{ fill: "#475569", fontSize: 12 }} />
+                    <PolarRadiusAxis angle={90} domain={[0, 100]} tick={{ fill: "#94a3b8", fontSize: 11 }} />
+                    <Radar name="Strength" dataKey="value" stroke="#3b82f6" fill="#3b82f6" fillOpacity={0.6} />
+                  </RadarChart>
+                </ResponsiveContainer>
 
-              <div className="competency-breakdown">
-                {data.map((skill) => (
-                  <div key={skill.skill} className="competency-item">
-                    <div className="competency-header">
-                      <span className="competency-name">{skill.skill}</span>
-                      <span className="competency-value">
-                        {skill.strength}%
-                      </span>
-                    </div>
-                    <div className="competency-bar-bg">
-                      <motion.div
-                        initial={{ width: 0 }}
-                        animate={{ width: `${skill.strength}%` }}
-                        transition={{ duration: 0.8 }}
-                        className={`competency-bar ${
-                          skill.strength >= 85
-                            ? "green"
-                            : skill.strength >= 75
-                            ? "blue"
-                            : "amber"
-                        }`}
-                      />
-                    </div>
-                    {skill.gap > 15 && (
-                      <div className="gap-warning">
-                        ⚠️ Improvement opportunity: {skill.gap}% gap
+                <div className="competency-breakdown">
+                  {data.map((skill, idx) => (
+                    <div key={`${skill.skill}-${idx}`} className="competency-item">
+                      <div className="competency-header">
+                        <span className="competency-name">{skill.skill}</span>
+                        <span className="competency-value">{skill.strength}%</span>
                       </div>
-                    )}
-                  </div>
-                ))}
-              </div>
+                      <div className="competency-bar-bg">
+                        <motion.div
+                          initial={{ width: 0 }}
+                          animate={{ width: `${skill.strength}%` }}
+                          transition={{ duration: 0.8 }}
+                          className={`competency-bar ${
+                            skill.strength >= 85 ? "green" : skill.strength >= 75 ? "blue" : "amber"
+                          }`}
+                        />
+                      </div>
+                      {skill.gap > 15 && <div className="gap-warning">⚠️ Improvement opportunity: {skill.gap}% gap</div>}
+                    </div>
+                  ))}
+                </div>
 
-              <div className="recommendation-box">
-                <strong>Recommendation:</strong> {getRecommendation(data)}
-              </div>
-            </motion.div>
-          ))}
+                {summary && <div className="recommendation-box"><strong>Recommendation:</strong> {summary}</div>}
+              </motion.div>
+            );
+          })}
         </div>
       )}
 
       {/* Placeholder */}
       {!showResults && !isAnalyzing && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          className="ai-placeholder"
-        >
+        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="ai-placeholder">
           <div className="placeholder-icon">🧠</div>
-          <p className="placeholder-text">
-            Run the AI analysis to view your detailed competency breakdown
-          </p>
+          <p className="placeholder-text">Run the AI analysis to view your detailed competency breakdown</p>
         </motion.div>
       )}
 

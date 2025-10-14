@@ -3,26 +3,25 @@ import { motion } from 'framer-motion';
 import { useAuth } from '../contexts/AuthContext';
 import { useNavigate } from 'react-router-dom';
 import { useGlobal } from "../contexts/GlobalContext.jsx";
-import axios from 'axios';
 
 const LoginScreen = () => {
-  const [employeeNumber, setEmployeeNumber] = useState('');
+  const [employeeNumber, setSEnteredEmployeeNumber] = useState('');
   const [selectedRole, setSelectedRole] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const { login } = useAuth();
   const navigate = useNavigate();
 
-  const { backendUrl, updateRole } = useGlobal();
+  const { updateRole , setEmployeeNumber , setRole } = useGlobal();
 
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
-    // if (!employeeNumber || !selectedRole) {
-    //   setError('Please enter your employee number and select a role.');
-    //   return;
-    // }
+    if (!employeeNumber || !selectedRole) {
+      setError('Please enter your employee number and select a role.');
+      return;
+    }
 
     // try {
     //   setLoading(true);
@@ -31,17 +30,12 @@ const LoginScreen = () => {
     //   });
 
     //   const role = response.data.role;
-    //   if (response.status === 200 && selectedRole === role) {
+    //   if (response.status === 200) {
     //     // Perform frontend login
     //     login(employeeNumber, selectedRole);
     //     updateRole(role);
     //     navigate('/dashboard');
     //   }
-
-    //    else if (response.status === 200 && selectedRole != role) {
-    //     setError("Role mismatch");
-    //    }
-      
     //   else {
     //     setError('Invalid response from server.');
     //   }
@@ -51,15 +45,25 @@ const LoginScreen = () => {
     // } finally {
     //   setLoading(false);
     // }
-         updateRole("MAnager");
-        navigate('/dashboard');
+
+    console.log(employeeNumber,selectedRole.toLowerCase())
+
+        setSEnteredEmployeeNumber(employeeNumber);
+
+        setRole(selectedRole.toLowerCase());
+        setEmployeeNumber(employeeNumber);
+        
+
+          login(employeeNumber,selectedRole);
+
+        navigate("/dashboard");
   };
 
   const handleInputChange = (e) => {
     const value = e.target.value;
     // Only allow numbers
     if (/^\d*$/.test(value)) {
-      setEmployeeNumber(value);
+      setSEnteredEmployeeNumber(value);
     }
   };
 

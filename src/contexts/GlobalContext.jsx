@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState } from 'react';
+import React, { createContext, useContext, useState, useEffect } from 'react';
 
 const GlobalContext = createContext();
 
@@ -11,20 +11,55 @@ export const useGlobal = () => {
 };
 
 export const GlobalProvider = ({ children }) => {
-  const [role, setRole] = useState('');
-  const [backendUrl, setBackendUrl] = useState('http://127.0.0.1:8000');
-  const [employeeNumber,setEmployeeNumber] = useState(0);
+  // Initialize state from localStorage with safe defaults
+  const [selectedRole, setRole] = useState(() => {
+    const stored = localStorage.getItem('selectedRole');
+    return stored ? String(stored) : '';
+  });
 
-  const updateRole = (newRole) => setRole(newRole);
-  const updateBackendUrl = (url) => setBackendUrl(url);
+  const [backendUrl, setBackendUrl] = useState(() => {
+    const stored = localStorage.getItem('backendUrl');
+    return stored ? String(stored) : 'http://localhost:8001';
+  });
+
+  const [employeeNumber, setEmployeeNumber] = useState(() => {
+    const stored = localStorage.getItem('employeeNumber');
+    return stored && !isNaN(parseInt(stored)) ? parseInt(stored) : 0;
+  });
+
+  // Update localStorage whenever state changes
+  useEffect(() => {
+    localStorage.setItem('selectedRole', selectedRole || '');
+  }, [selectedRole]);
+
+  useEffect(() => {
+    localStorage.setItem('backendUrl', backendUrl || 'http://localhost:8001');
+  }, [backendUrl]);
+
+  useEffect(() => {
+    localStorage.setItem('employeeNumber', employeeNumber || 0);
+  }, [employeeNumber]);
+
+  const updateRole = (newRole) => setRole(newRole || '');
+  const updateBackendUrl = (url) => setBackendUrl(url || 'http://localhost:8001');
   const resetGlobalState = () => {
     setRole('');
-    setBackendUrl('http://127.0.0.1:8000');
+    setBackendUrl('http://localhost:8001');
+    setEmployeeNumber(0);
   };
 
   return (
     <GlobalContext.Provider
-      value={{ role, backendUrl, updateRole, updateBackendUrl, resetGlobalState , employeeNumber,setEmployeeNumber}}
+      value={{
+        selectedRole,
+        setRole,
+        backendUrl,
+        updateRole,
+        updateBackendUrl,
+        resetGlobalState,
+        employeeNumber,
+        setEmployeeNumber,
+      }}
     >
       {children}
     </GlobalContext.Provider>

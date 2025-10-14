@@ -1,0 +1,204 @@
+/* Container */
+.plan-container {
+  padding: 2rem;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.plan-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.plan-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.plan-subtitle {
+  color: #475569;
+  font-size: 1rem;
+}
+
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #334155;
+  font-weight: 500;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.plan-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-4px);
+  background: #f9fafb;
+}
+
+.card-course {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.card-duration {
+  color: #475569;
+  margin: 0.4rem 0;
+}
+
+.card-click-hint {
+  color: #6366f1;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Course Page */
+.course-page-container {
+  padding: 2rem;
+  background: #f9fafb;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  background: #e2e8f0;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.back-btn:hover {
+  background: #cbd5e1;
+}
+
+.course-header {
+  margin: 2rem 0;
+}
+
+.course-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.course-duration {
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.course-goal {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  color: #334155;
+}
+
+/* Learning Plan */
+.month-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  border-left: 5px solid #4f46e5;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.month-header {
+  margin-bottom: 1rem;
+}
+
+.month-number {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.month-focus {
+  font-size: 1.2rem;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+/* Topics */
+.topic-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  margin-bottom: 0.5rem;
+  transition: transform 0.1s;
+}
+
+.topic-item:hover {
+  transform: translateX(4px);
+}
+
+.topic-item.completed span {
+  text-decoration: line-through;
+  color: #16a34a;
+}
+
+/* Resources */
+.resources-section {
+  margin-top: 1.5rem;
+}
+
+.resource-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.8rem;
+  margin-bottom: 0.6rem;
+}
+
+.resource-title {
+  font-weight: 600;
+  color: #111827;
+}
+
+.resource-creator {
+  color: #475569;
+  margin-left: 0.3rem;
+}
+
+/* YouTube Player */
+.youtube-container {
+  margin-top: 0.5rem;
+  aspect-ratio: 16 / 9;
+}
+
+.youtube-container iframe {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  border: none;
+}
