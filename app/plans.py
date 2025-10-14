@@ -227,5 +227,5 @@ if __name__ == "__main__":
     parser.add_argument("--id", "-i", required=True, help="Employee ID to analyze")
     args = parser.parse_args()
 
-    out = build_growth_plan(args.id)
+    out = build_dev_plan(args.id)
     print(json.dumps(out, indent=2, ensure_ascii=False))

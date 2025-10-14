@@ -7,8 +7,11 @@ from flask import Flask, request, jsonify
 from app.extract import build_detailed_response
 from app.plans import build_dev_plan 
 from app.manager_analysis import build_manager_summary
+from app.skill_taxonomy import build_taxonomy
+from flask_cors import CORS
 
 app = Flask(__name__)
+CORS(app)
 
 @app.route("/", methods=["GET"])
 def home():
@@ -75,7 +78,21 @@ def growth_plan():
     except Exception as e:
         return jsonify({"error": str(e)}), 500
 
+@app.route("/skills_taxonomy", methods=["POST"])
+def skills_taxonomy():
+    try:
+        data = request.get_json(force=True)
+        emp_id = str(data.get("employee_id", "")).strip()
+        role = str(data.get("role", "")).strip().lower()
 
+        if not emp_id:
+            return jsonify({"error": "Missing employee_id"}), 400
+
+        result = build_taxonomy(emp_id)
+        return jsonify(result), 200
+
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
 
 
 

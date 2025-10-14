@@ -1,0 +1,213 @@
+{
+  "EmployeeNumber": "8807597",
+  "EmployeeName": "Benjamin Luna",
+  "Role": "Scrum Master",
+  "Technical": {
+    "goal": "Deliver all assigned project requirements within agreed timelines with 100% accuracy.",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "January",
+        "focus_area": "Project scope and requirements understanding",
+        "topics": [
+          "Understanding project objectives",
+          "Defining requirements clearly"
+        ],
+        "resources": [
+          {
+            "title": "Scrum Master Development",
+            "creator": "scrummaster.com"
+          },
+          {
+            "title": "Domain Expertise Training",
+            "creator": "ed2go.com"
+          }
+        ]
+      },
+      {
+        "month": "February",
+        "focus_area": "Refining requirements based on feedback",
+        "topics": [
+          "Reviewing and prioritizing requirements",
+          "Communicating clearly"
+        ],
+        "resources": [
+          {
+            "title": "Scrum Master Development",
+            "creator": "scrummaster.com"
+          },
+          {
+            "title": "Domain Expertise Training",
+            "creator": "ed2go.com"
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "title": "Scrum Master Development",
+        "creator": "scrummaster.com"
+      },
+      {
+        "title": "Domain Expertise Training",
+        "creator": "ed2go.com"
+      }
+    ]
+  },
+  "Behavioral": {
+    "goal": "Improve Time Management, Leadership, Teamwork, and Problem Solving skills to meet or exceed performance targets by end of each month.",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "September",
+        "focus_area": "Time Management",
+        "topics": [
+          "Setting time goals",
+          "Organizing tasks effectively"
+        ],
+        "resources": [
+          {
+            "title": " productivity tips and strategies",
+            "creator": "time Management Tips"
+          },
+          {
+            "title": "Leadership strategies for team success",
+            "creator": "leadershipTips.com"
+          }
+        ]
+      },
+      {
+        "month": "October",
+        "focus_area": "Leadership",
+        "topics": [
+          "Building a strong leadership profile",
+          "Communicating effectively"
+        ],
+        "resources": [
+          {
+            "title": "Leadership Development Workshops",
+            "creator": "workshops.com"
+          },
+          {
+            "title": "Team Leadership Training",
+            "creator": "team_leadership.com"
+          }
+        ]
+      },
+      {
+        "month": "November",
+        "focus_area": "Teamwork",
+        "topics": [
+          "Effective collaboration strategies",
+          "Active listening"
+        ],
+        "resources": [
+          {
+            "title": "Collaboration Strategies for Success",
+            "creator": "collaborate.com"
+          },
+          {
+            "title": "Active Listening in Work Settings",
+            "creator": "activelistening.com"
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "title": "Time Management Tips and Strategies",
+        "creator": "timeManagementTips.com"
+      },
+      {
+        "title": "Leadership Strategies for Team Success",
+        "creator": "leadershipTips.com"
+      },
+      {
+        "title": "Building a Strong Leadership Profile",
+        "creator": "leadershipWorkshops.com"
+      },
+      {
+        "title": "Communicating Effectively in Work Settings",
+        "creator": "communicationTips.com"
+      }
+    ]
+  },
+  "Domain": {
+    "goal": "Complete one domain certification or advanced BA training within six months and achieve at least a 50% improvement by end of each month.",
+    "duration": "6 months",
+    "learning_path": [
+      {
+        "month": "May",
+        "focus_area": "Payment Expertise",
+        "topics": [
+          "Understanding payment processes",
+          "Validating transactions"
+        ],
+        "resources": [
+          {
+            "title": "Payment Process Guide",
+            "creator": "paymentGuide.com"
+          },
+          {
+            "title": "Validating Transactions in UAT",
+            "creator": "validations.com"
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "focus_area": "Banking Expertise",
+        "topics": [
+          "Understanding banking systems",
+          "Validating transactions"
+        ],
+        "resources": [
+          {
+            "title": "Banking Systems Guide",
+            "creator": "bankingGuide.com"
+          },
+          {
+            "title": "Validating Transactions in Production",
+            "creator": "transactionsGuide.com"
+          }
+        ]
+      },
+      {
+        "month": "July",
+        "focus_area": "Application-specific Business Knowledge",
+        "topics": [
+          "Understanding business models",
+          "Validating transactions"
+        ],
+        "resources": [
+          {
+            "title": "Business Model Guide",
+            "creator": "businessGuide.com"
+          },
+          {
+            "title": "Validating Transactions in Retail",
+            "creator": "retailGuide.com"
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "title": "Payment Process Guide",
+        "creator": "paymentGuide.com"
+      },
+      {
+        "title": "Banking Systems Guide",
+        "creator": "bankingGuide.com"
+      },
+      {
+        "title": "Application-specific Business Knowledge",
+        "creator": "businessGuide.com"
+      },
+      {
+        "title": "Retail Guide",
+        "creator": "retailGuide.com"
+      }
+    ]
+  }
+}

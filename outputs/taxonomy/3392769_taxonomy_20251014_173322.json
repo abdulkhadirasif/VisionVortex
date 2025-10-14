@@ -1,0 +1,49 @@
+{
+  "EmployeeNumber": "3392769",
+  "EmployeeName": "Mary Meyers",
+  "Role": "Dev",
+  "Taxonomy": {
+    "Strengths": [
+      {
+        "skill": "Technical Depth",
+        "evidence": "Consistently meets expectations and delivers high-quality work."
+      },
+      {
+        "skill": "Communication",
+        "evidence": "Guides the team effectively"
+      },
+      {
+        "skill": "Leadership",
+        "evidence": "Participates in all sprint ceremonies and ensures QA sign-off within agreed timelines"
+      }
+    ],
+    "Gaps": [
+      {
+        "skill": "Teamwork",
+        "evidence": "Needs clearer updates during sprint reviews"
+      },
+      {
+        "skill": "Execution Logs",
+        "evidence": "Needs better organization and tracking of execution logs"
+      },
+      {
+        "skill": "Time Management",
+        "evidence": "Needs more effective time management for tasks"
+      }
+    ],
+    "EnhancementAreas": [
+      {
+        "skill": "Technical Depth",
+        "evidence": "Should focus on advanced automation tools to leverage her advanced certifications"
+      },
+      {
+        "skill": "Communication",
+        "evidence": "Can communicate better with team members and stakeholders"
+      },
+      {
+        "skill": "Leadership",
+        "evidence": "Can lead teams more effectively in guiding the team effectively"
+      }
+    ]
+  }
+}

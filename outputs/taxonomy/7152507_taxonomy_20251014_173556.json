@@ -1,0 +1,41 @@
+{
+  "EmployeeNumber": "7152507",
+  "EmployeeName": "Edwin Park",
+  "Role": "BA",
+  "Taxonomy": {
+    "Strengths": [
+      {
+        "skill": "Technical Skills",
+        "evidence": "Proven track record in managing project timelines and deadlines through effective communication of technical requirements."
+      },
+      {
+        "skill": "Domain Expertise",
+        "evidence": "Strong understanding of automation tools, application-specific business knowledge, and project tracking methods."
+      },
+      {
+        "skill": "Behavioral Skills",
+        "evidence": "Time Management and Problem Solving skills are excellent in managing projects and resolving issues effectively."
+      }
+    ],
+    "Gaps": [
+      {
+        "skill": "Communication",
+        "evidence": "Needs to improve clarity in team communication during sprint reviews and updates."
+      }
+    ],
+    "EnhancementAreas": [
+      {
+        "skill": "Technical Depth",
+        "evidence": "Should focus on advanced automation tools to enhance project efficiency."
+      },
+      {
+        "skill": "Time Management",
+        "evidence": "Needs better organization during tasks to manage time more effectively."
+      },
+      {
+        "skill": "Problem Solving",
+        "evidence": "Finds quick solutions to technical issues, but could explore more innovative problem-solving approaches."
+      }
+    ]
+  }
+}
