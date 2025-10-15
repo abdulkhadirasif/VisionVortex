@@ -33,45 +33,45 @@ const AIAnalysisScreen = () => {
   const analysisText = "Analyzing performance data and extracting key competencies...";
 
   // Transform metrics_raw into array of {skill, strength, gap}
-const transformMetrics = (metricsRaw) => {
-  if (!metricsRaw) return [];
-  const result = [];
+  const transformMetrics = (metricsRaw) => {
+    if (!metricsRaw) return [];
+    const result = [];
 
-  // Check if it's JSON-like (has braces or quotes)
-  const isJsonLike = metricsRaw.trim().startsWith("{") || metricsRaw.includes("'");
+    // Check if it's JSON-like (has braces or quotes)
+    const isJsonLike = metricsRaw.trim().startsWith("{") || metricsRaw.includes("'");
 
-  if (isJsonLike) {
-    // Replace single quotes with double quotes for valid JSON
-    const jsonString = metricsRaw
-      .replace(/'/g, '"')
-      .replace(/,\s*}/g, "}") // remove trailing commas
-      .replace(/,\s*$/g, ""); // remove trailing comma at end
+    if (isJsonLike) {
+      // Replace single quotes with double quotes for valid JSON
+      const jsonString = metricsRaw
+        .replace(/'/g, '"')
+        .replace(/,\s*}/g, "}") // remove trailing commas
+        .replace(/,\s*$/g, ""); // remove trailing comma at end
 
-    try {
-      const obj = JSON.parse(jsonString);
-      for (const key in obj) {
-        if (!obj.hasOwnProperty(key)) continue;
-        const value = parseInt(obj[key].toString().replace("%", "").trim());
-        result.push({ skill: key, strength: value, gap: 100 - value });
+      try {
+        const obj = JSON.parse(jsonString);
+        for (const key in obj) {
+          if (!obj.hasOwnProperty(key)) continue;
+          const value = parseInt(obj[key].toString().replace("%", "").trim());
+          result.push({ skill: key, strength: value, gap: 100 - value });
+        }
+      } catch (err) {
+        console.warn("Failed to parse JSON metrics:", metricsRaw, err);
       }
-    } catch (err) {
-      console.warn("Failed to parse JSON metrics:", metricsRaw, err);
+    } else {
+      // Semicolon-separated key: value pairs
+      const parts = metricsRaw.split(";").map((p) => p.trim()).filter(Boolean);
+      parts.forEach((part) => {
+        const colonIndex = part.indexOf(":");
+        if (colonIndex === -1) return;
+        const key = part.slice(0, colonIndex).trim();
+        const value = part.slice(colonIndex + 1).replace("%", "").trim();
+        const strength = parseInt(value);
+        result.push({ skill: key, strength, gap: 100 - strength });
+      });
     }
-  } else {
-    // Semicolon-separated key: value pairs
-    const parts = metricsRaw.split(";").map((p) => p.trim()).filter(Boolean);
-    parts.forEach((part) => {
-      const colonIndex = part.indexOf(":");
-      if (colonIndex === -1) return;
-      const key = part.slice(0, colonIndex).trim();
-      const value = part.slice(colonIndex + 1).replace("%", "").trim();
-      const strength = parseInt(value);
-      result.push({ skill: key, strength, gap: 100 - strength });
-    });
-  }
 
-  return result;
-};
+    return result;
+  };
 
 
 
@@ -200,9 +200,8 @@ const transformMetrics = (metricsRaw) => {
                           initial={{ width: 0 }}
                           animate={{ width: `${skill.strength}%` }}
                           transition={{ duration: 0.8 }}
-                          className={`competency-bar ${
-                            skill.strength >= 85 ? "green" : skill.strength >= 75 ? "blue" : "amber"
-                          }`}
+                          className={`competency-bar ${skill.strength >= 85 ? "green" : skill.strength >= 75 ? "blue" : "amber"
+                            }`}
                         />
                       </div>
                       {skill.gap > 15 && <div className="gap-warning">⚠️ Improvement opportunity: {skill.gap}% gap</div>}
