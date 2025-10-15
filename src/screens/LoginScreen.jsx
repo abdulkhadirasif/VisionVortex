@@ -12,7 +12,7 @@ const LoginScreen = () => {
   const { login } = useAuth();
   const navigate = useNavigate();
 
-  const { updateRole , setEmployeeNumber , setRole } = useGlobal();
+  const { updateRole, setEmployeeNumber, setRole } = useGlobal();
 
 
   const handleSubmit = async (e) => {
@@ -46,17 +46,17 @@ const LoginScreen = () => {
     //   setLoading(false);
     // }
 
-    console.log(employeeNumber,selectedRole.toLowerCase())
+    console.log(employeeNumber, selectedRole.toLowerCase())
 
-        setSEnteredEmployeeNumber(employeeNumber);
+    setSEnteredEmployeeNumber(employeeNumber);
 
-        setRole(selectedRole.toLowerCase());
-        setEmployeeNumber(employeeNumber);
-        
+    setRole(selectedRole.toLowerCase());
+    setEmployeeNumber(employeeNumber);
 
-          login(employeeNumber,selectedRole);
 
-        navigate("/dashboard");
+    login(employeeNumber, selectedRole);
+
+    navigate("/dashboard");
   };
 
   const handleInputChange = (e) => {

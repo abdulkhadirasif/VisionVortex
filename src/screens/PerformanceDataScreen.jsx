@@ -22,8 +22,8 @@ const PerformanceDataScreen = () => {
           ? `${backendUrl}/analyze`
           : `${backendUrl}/skills_taxonomy`;
 
-          console.log(employeeNumber,selectedRole);
-          
+      console.log(employeeNumber, selectedRole);
+
 
       const response = await axios.post(endpoint, {
         employee_id: employeeNumber || "",
@@ -31,7 +31,7 @@ const PerformanceDataScreen = () => {
       });
 
       console.log(response.data);
-      
+
       setData(response.data);
     } catch (err) {
       console.error(err);

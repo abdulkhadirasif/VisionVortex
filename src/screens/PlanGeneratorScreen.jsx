@@ -73,7 +73,7 @@ const CoursesPage = ({ courses, onSelectCourse, loading }) => (
                 Course on: {course.course || ""}
               </h3>
               <p className="card-duration">
-                Duration: {course.duration || ""} 
+                Duration: {course.duration || ""}
               </p>
               <p className="card-click-hint">
                 Goal: {course.goal || ""}
@@ -179,8 +179,8 @@ const CourseDetailPage = ({ course, onBack }) => {
                     res?.title?.includes("youtu.be") ||
                     res?.creator?.includes("youtube.com") ||
                     res?.creator?.includes("youtu.be")) && (
-                    <YouTubePlayer url={res?.title || res?.creator || ""} />
-                  )}
+                      <YouTubePlayer url={res?.title || res?.creator || ""} />
+                    )}
                 </div>
               ))}
             </div>
@@ -209,7 +209,7 @@ const PlanGeneratorScreen = () => {
 
         const data = response.data || {};
         console.log(data);
-        
+
         const mappedCourses = Object.keys(data)
           .filter(
             (key) =>
